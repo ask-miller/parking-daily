@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全国停车政策与动态早报</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #656d76;
+      --border: #e5e7eb;
+      --accent: #0969da;
+      --star: #d97706;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    h1 { margin: 0; font-size: 18px; }
+    .meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .toolbar {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    .toolbar input[type="search"] {
+      flex: 1;
+      min-width: 160px;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .btn {
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      color: var(--text);
+    }
+    .btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    main { padding: 14px 16px 40px; }
+    .date-group { margin-bottom: 20px; }
+    .date-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      margin: 12px 0 8px;
+      padding-left: 4px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .card.read { opacity: 0.58; }
+    .star-btn {
+      border: none;
+      background: transparent;
+      font-size: 18px;
+      cursor: pointer;
+      padding: 0 2px;
+      color: #cbd5e1;
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+    .star-btn.starred { color: var(--star); }
+    .content { flex: 1; min-width: 0; }
+    .title {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      display: block;
+    }
+    .title:hover { color: var(--accent); }
+    .snippet {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .tags {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .badge {
+      background: #eff6ff;
+      color: #1d4ed8;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 11px;
+    }
+    details.tender-box {
+      margin-top: 24px;
+      border: 1px dashed #cbd5e1;
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #fafafa;
+    }
+    details.tender-box summary {
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      user-select: none;
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>全国停车政策与动态早报</h1>
+      <div class="meta" id="meta">正在加载数据…</div>
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="搜索城市、县城、收费、共享、特许经营…" />
+        <button class="btn active" id="btn-all">全部</button>
+        <button class="btn" id="btn-starred">仅看标星</button>
+        <button class="btn" id="btn-unread">仅看未读</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="policy-list"></div>
+    <details class="tender-box" id="tender-section" style="display:none;">
+      <summary id="tender-summary">招投标 / 中标公告（点击展开）</summary>
+      <div id="tender-list" style="margin-top:10px;"></div>
+    </details>
+  </main>
+
+  <script>
+    const STAR_KEY = "parking_daily_stars";
+    const READ_KEY = "parking_daily_reads";
+    let allItems = [];
+    let filterMode = "all";
+
+    const getSet = (key) => {
+      try { return new Set(JSON.parse(localStorage.getItem(key) || "[]")); }
+      catch { return new Set(); }
+    };
+    const saveSet = (key, set) => localStorage.setItem(key, JSON.stringify([...set]));
+
+    let stars = getSet(STAR_KEY);
+    let reads = getSet(READ_KEY);
+
+    function createCard(item) {
+      const card = document.createElement("div");
+      card.className = "card" + (reads.has(item.id) ? " read" : "");
+
+      const starBtn = document.createElement("button");
+      starBtn.className = "star-btn" + (stars.has(item.id) ? " starred" : "");
+      starBtn.textContent = stars.has(item.id) ? "★" : "☆";
+      starBtn.title = "标星收藏";
+      starBtn.onclick = () => {
+        if (stars.has(item.id)) stars.delete(item.id);
+        else stars.add(item.id);
+        saveSet(STAR_KEY, stars);
+        render();
+      };
+
+      const content = document.createElement("div");
+      content.className = "content";
+
+      const link = document.createElement("a");
+      link.className = "title";
+      link.href = item.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = item.title;
+      link.onclick = () => {
+        reads.add(item.id);
+        saveSet(READ_KEY, reads);
+        card.classList.add("read");
+      };
+
+      content.appendChild(link);
+
+      if (item.snippet) {
+        const sn = document.createElement("div");
+        sn.className = "snippet";
+        sn.textContent = item.snippet;
+        content.appendChild(sn);
+      }
+
+      const tags = document.createElement("div");
+      tags.className = "tags";
+      tags.innerHTML = `<span class="badge">${item.source || "资讯"}</span><span>${item.pub_date || ""}</span>`;
+      content.appendChild(tags);
+
+      card.appendChild(starBtn);
+      card.appendChild(content);
+      return card;
+    }
+
+    function render() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const filtered = allItems.filter(item => {
+        if (filterMode === "starred" && !stars.has(item.id)) return false;
+        if (filterMode === "unread" && reads.has(item.id)) return false;
+        if (q) {
+          const text = `${item.title} ${item.snippet || ""} ${item.source || ""}`.toLowerCase();
+          return text.includes(q);
+        }
+        return true;
+      });
+
+      const policies = filtered.filter(i => i.category !== "tender");
+      const tenders = filtered.filter(i => i.category === "tender");
+
+      const policyEl = document.getElementById("policy-list");
+      policyEl.innerHTML = "";
+      if (policies.length === 0) {
+        policyEl.innerHTML = `<div class="empty">当前筛选条件下暂无条目。如果是首次部署，请到 GitHub Actions 手动运行一次抓取任务。</div>`;
+      } else {
+        const grouped = {};
+        for (const item of policies) {
+          const d = item.pub_date || "未知日期";
+          if (!grouped[d]) grouped[d] = [];
+          grouped[d].push(item);
+        }
+        for (const d of Object.keys(grouped).sort().reverse()) {
+          const groupDiv = document.createElement("div");
+          groupDiv.className = "date-group";
+          const dt = document.createElement("div");
+          dt.className = "date-title";
+          dt.textContent = `${d}（${grouped[d].length} 条）`;
+          groupDiv.appendChild(dt);
+          grouped[d].forEach(i => groupDiv.appendChild(createCard(i)));
+          policyEl.appendChild(groupDiv);
+        }
+      }
+
+      const tenderSec = document.getElementById("tender-section");
+      const tenderList = document.getElementById("tender-list");
+      const tenderSum = document.getElementById("tender-summary");
+      if (tenders.length > 0) {
+        tenderSec.style.display = "block";
+        tenderSum.textContent = `招投标 / 中标公告（共 ${tenders.length} 条，点击展开）`;
+        tenderList.innerHTML = "";
+        tenders.forEach(i => tenderList.appendChild(createCard(i)));
+      } else {
+        tenderSec.style.display = "none";
+      }
+    }
+
+    function setFilter(mode) {
+      filterMode = mode;
+      document.getElementById("btn-all").classList.toggle("active", mode === "all");
+      document.getElementById("btn-starred").classList.toggle("active", mode === "starred");
+      document.getElementById("btn-unread").classList.toggle("active", mode === "unread");
+      render();
+    }
+
+    document.getElementById("btn-all").onclick = () => setFilter("all");
+    document.getElementById("btn-starred").onclick = () => setFilter("starred");
+    document.getElementById("btn-unread").classList.toggle("active", false);
+    document.getElementById("btn-unread").onclick = () => setFilter("unread");
+    document.getElementById("search").oninput = render;
+
+    fetch("data.json?t=" + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        allItems = data.items || [];
+        const meta = document.getElementById("meta");
+        meta.textContent = data.updated_at
+          ? `最近更新：${data.updated_at} ｜ 累计收录 ${allItems.length} 条（本地保留标星与已读状态）`
+          : "尚未执行首次抓取，请到 GitHub Actions 手动运行一次 Daily Parking News。";
+        render();
+      })
+      .catch(() => {
+        document.getElementById("meta").textContent = "加载 data.json 失败，请确认文件已上传至仓库根目录。";
+      });
+  </script>
+</body>
+</html>
