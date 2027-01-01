@@ -1,7 +1,15 @@
 {
-  "updated_at": "",
+  "updated_at": "2027-01-01 08:37 (北京时间)",
   "new_count_last_run": 0,
   "daily_briefs": {},
-  "source_status": {},
+  "source_status": {
+    "RSS:停车收费 政策 OR 办": "error: ParseError",
+    "RSS:路侧停车 OR 路内泊位": "error: ParseError",
+    "RSS:智慧停车 县城 OR 县": "error: ParseError",
+    "RSS:错时共享 停车 OR 停": "error: ParseError",
+    "RSS:停车场 特许经营 OR ": "error: ParseError",
+    "中国停车网-政策": "error: InvalidSchema",
+    "Gemini梳理": "skipped/fallback"
+  },
   "items": []
 }
