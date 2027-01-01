@@ -4,7 +4,6 @@ import json
 import os
 import re
 import urllib.parse
-import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
 import requests
@@ -18,7 +17,8 @@ HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
-    )
+    ),
+    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
 }
 
 INCLUDE_KEYWORDS = [
@@ -55,7 +55,8 @@ def now_bj_str() -> str:
 
 
 def normalize_url(url: str) -> str:
-    parsed = urllib.parse.urlparse(url.strip())
+    url = url.strip()
+    parsed = urllib.parse.urlparse(url)
     query = urllib.parse.parse_qsl(parsed.query, keep_blank_values=False)
     filtered = [
         (k, v) for k, v in query
@@ -102,38 +103,49 @@ def extract_date(text: str, default_date: str) -> str:
     return default_date
 
 
-def parse_bing_rss(query: str) -> list[dict]:
-    encoded = urllib.parse.quote(query)
-    url = f"https://www.bing.com/news/search?q={encoded}&format=rss&mkt=zh-CN"
-    resp = requests.get(url, headers=HEADERS, timeout=20)
-    resp.raise_for_status()
-    root = ET.fromstring(resp.content)
+def parse_rss_items(content: bytes, default_source: str) -> list[dict]:
+    """用宽容模式解析 RSS XML（兼容 Bing News 和 Google News）"""
+    soup = BeautifulSoup(content, "html.parser")
+    items = soup.find_all("item")
     results = []
     default_d = today_bj().isoformat()
 
-    for item in root.findall("./channel/item"):
-        title = (item.findtext("title") or "").strip()
-        link = (item.findtext("link") or "").strip()
-        desc_raw = (item.findtext("description") or "").strip()
+    for item in items:
+        title_tag = item.find("title")
+        link_tag = item.find("link")
+        desc_tag = item.find("description")
+        pub_tag = item.find("pubdate")
+        src_tag = item.find("source") or item.find("news:source")
+
+        title = title_tag.get_text(" ", strip=True) if title_tag else ""
+        # html.parser 下 <link> 可能是自闭合标签，文本在 next_sibling
+        link = ""
+        if link_tag:
+            link = link_tag.get_text(strip=True)
+            if not link and link_tag.next_sibling:
+                link = str(link_tag.next_sibling).strip()
+
+        desc_raw = desc_tag.get_text(" ", strip=True) if desc_tag else ""
         snippet = BeautifulSoup(desc_raw, "html.parser").get_text(" ", strip=True)
-        pub_date_raw = item.findtext("pubDate") or ""
-        source = item.findtext("{http://www.bing.com/news}Source") or "新闻聚合"
+        source = src_tag.get_text(" ", strip=True) if src_tag else default_source
 
         pub_date = default_d
-        if pub_date_raw:
+        if pub_tag:
             try:
-                dt = parsedate_to_datetime(pub_date_raw)
+                dt = parsedate_to_datetime(pub_tag.get_text(strip=True))
                 pub_date = (dt + datetime.timedelta(hours=8)).date().isoformat()
             except Exception:
                 pass
 
+        if not title or not link or not link.startswith(("http://", "https://")):
+            continue
+
+        # 提取 Bing 跳转中的真实链接
         parsed = urllib.parse.urlparse(link)
         qs = urllib.parse.parse_qs(parsed.query)
         if "url" in qs and qs["url"]:
             link = qs["url"][0]
 
-        if not title or not link:
-            continue
         category = classify_item(title, snippet)
         if not category:
             continue
@@ -157,7 +169,24 @@ def parse_bing_rss(query: str) -> list[dict]:
     return results
 
 
+def parse_google_news_rss(query: str) -> list[dict]:
+    encoded = urllib.parse.quote(query)
+    url = f"https://news.google.com/rss/search?q={encoded}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    resp = requests.get(url, headers=HEADERS, timeout=20)
+    resp.raise_for_status()
+    return parse_rss_items(resp.content, "Google新闻")
+
+
+def parse_bing_rss(query: str) -> list[dict]:
+    encoded = urllib.parse.quote(query)
+    url = f"https://www.bing.com/news/search?q={encoded}&format=rss&mkt=zh-CN"
+    resp = requests.get(url, headers=HEADERS, timeout=20)
+    resp.raise_for_status()
+    return parse_rss_items(resp.content, "Bing新闻")
+
+
 def parse_chinaparking(url: str, label: str) -> list[dict]:
+    url = url.strip()
     resp = requests.get(url, headers=HEADERS, timeout=20)
     resp.encoding = resp.apparent_encoding or "utf-8"
     resp.raise_for_status()
@@ -169,16 +198,16 @@ def parse_chinaparking(url: str, label: str) -> list[dict]:
     for a in soup.find_all("a", href=True):
         title = a.get_text(" ", strip=True)
         href = a["href"].strip()
-
-        # 只保留真正的新闻详情页，过滤掉栏目/分类/零部件导航页
-        if not re.search(r"(newsid_\d+|/202\d|/article/|detail)", href, re.I):
-            continue
         if len(title) < 10 or len(title) > 90:
+            continue
+        if href.startswith(("javascript:", "mailto:", "#")):
             continue
         if not any(k in title for k in INCLUDE_KEYWORDS):
             continue
 
         full_url = urllib.parse.urljoin(url, href)
+        if not full_url.startswith(("http://", "https://")):
+            continue
         if full_url in seen_local:
             continue
         seen_local.add(full_url)
@@ -187,7 +216,6 @@ def parse_chinaparking(url: str, label: str) -> list[dict]:
         if not category:
             continue
 
-        # 尽量从父级或祖父级文本中提取真实发布日期
         context_text = ""
         if a.parent:
             context_text += " " + a.parent.get_text(" ", strip=True)
@@ -215,7 +243,6 @@ def parse_chinaparking(url: str, label: str) -> list[dict]:
 
 
 def summarize_with_gemini(target_items: list[dict], today_str: str) -> tuple[dict | None, dict]:
-    """调用 Gemini 做价值评级、深度要点拆解、运营启示与每日总览。"""
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key or not target_items:
         return None, {}
@@ -254,7 +281,7 @@ def summarize_with_gemini(target_items: list[dict], today_str: str) -> tuple[dic
       "关键动向 2：重点关注非一线或共性运营趋势",
       "关键动向 3（如有）：政策落地、标准或商业模式变化"
     ],
-    "watch_out": "一句给运营者的务实提醒或值得追踪的切入点（如调价口径、投诉率控制、县域试点复盘）"
+    "watch_out": "一句给运营者的务实提醒或值得追踪的切入点"
   }},
   "items": [
     {{
@@ -316,6 +343,20 @@ def load_existing() -> dict:
             return {"updated_at": "", "daily_briefs": {}, "source_status": {}, "items": []}
 
 
+def add_unique(batch: list[dict], new_items: list[dict], known_urls: set, known_titles: set) -> int:
+    added = 0
+    for item in batch:
+        u = normalize_url(item["url"])
+        t = title_fingerprint(item["title"])
+        if u in known_urls or t in known_titles:
+            continue
+        known_urls.add(u)
+        known_titles.add(t)
+        new_items.append(item)
+        added += 1
+    return added
+
+
 def main():
     existing = load_existing()
     old_items = existing.get("items", [])
@@ -327,41 +368,39 @@ def main():
     new_items = []
     source_status = {}
 
+    # 1. Google News 中文 RSS（海外 GitHub 节点最稳定）
     for q in RSS_QUERIES:
-        key = f"RSS:{q[:12]}"
+        key = f"GNews:{q[:10]}"
+        try:
+            batch = parse_google_news_rss(q)
+            add_unique(batch, new_items, known_urls, known_titles)
+            source_status[key] = f"ok ({len(batch)})"
+        except Exception as e:
+            source_status[key] = f"error: {type(e).__name__}: {str(e)[:40]}"
+
+    # 2. Bing 新闻 RSS（宽容解析）
+    for q in RSS_QUERIES[:3]:
+        key = f"Bing:{q[:10]}"
         try:
             batch = parse_bing_rss(q)
+            add_unique(batch, new_items, known_urls, known_titles)
             source_status[key] = f"ok ({len(batch)})"
-            for item in batch:
-                u = normalize_url(item["url"])
-                t = title_fingerprint(item["title"])
-                if u in known_urls or t in known_titles:
-                    continue
-                known_urls.add(u)
-                known_titles.add(t)
-                new_items.append(item)
         except Exception as e:
-            source_status[key] = f"error: {type(e).__name__}"
+            source_status[key] = f"error: {type(e).__name__}: {str(e)[:40]}"
 
+    # 3. 中国停车网政策频道
     try:
-        cp_batch = parse_chinaparking("[http://www.chinaparking.org/policy.html](http://www.chinaparking.org/policy.html)", "中国停车网")
+        cp_url = "[http://www.chinaparking.org/policy.html](http://www.chinaparking.org/policy.html)"
+        cp_batch = parse_chinaparking(cp_url, "中国停车网")
+        add_unique(cp_batch, new_items, known_urls, known_titles)
         source_status["中国停车网-政策"] = f"ok ({len(cp_batch)})"
-        for item in cp_batch:
-            u = normalize_url(item["url"])
-            t = title_fingerprint(item["title"])
-            if u in known_urls or t in known_titles:
-                continue
-            known_urls.add(u)
-            known_titles.add(t)
-            new_items.append(item)
     except Exception as e:
-        source_status["中国停车网-政策"] = f"error: {type(e).__name__}"
+        source_status["中国停车网-政策"] = f"error: {type(e).__name__}: {str(e)[:40]}"
 
     cutoff = (today_bj() - datetime.timedelta(days=MAX_DAYS)).isoformat()
     merged = new_items + old_items
     merged = [i for i in merged if i.get("pub_date", "9999-99-99") >= cutoff]
 
-    # 优先对尚未做过深度拆解（没有 key_points）的政策/运营条目跑 AI 梳理
     cur_date = today_bj().isoformat()
     pending_ai = [
         i for i in merged
@@ -381,6 +420,8 @@ def main():
                 if res["tags"]:
                     item["tags"] = res["tags"]
         source_status["Gemini梳理"] = f"ok ({len(ai_map)} 条)"
+    elif not pending_ai:
+        source_status["Gemini梳理"] = "no pending items"
     elif os.environ.get("GEMINI_API_KEY"):
         source_status["Gemini梳理"] = "skipped/fallback"
     else:
