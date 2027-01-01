@@ -13,6 +13,8 @@
       --border: #e5e7eb;
       --accent: #0969da;
       --star: #d97706;
+      --brief-bg: #f0f6ff;
+      --brief-border: #bfdbfe;
     }
     * { box-sizing: border-box; }
     body {
@@ -20,7 +22,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.55;
     }
     header {
       position: sticky;
@@ -63,6 +65,24 @@
       border-color: var(--accent);
     }
     main { padding: 14px 16px 40px; }
+    .brief-box {
+      background: var(--brief-bg);
+      border: 1px solid var(--brief-border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+    }
+    .brief-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #1e40af;
+      margin-bottom: 4px;
+    }
+    .brief-text {
+      font-size: 14px;
+      color: #1f2937;
+      margin: 0;
+    }
     .date-group { margin-bottom: 20px; }
     .date-title {
       font-size: 13px;
@@ -98,10 +118,19 @@
       color: var(--text);
       text-decoration: none;
       font-size: 15px;
-      font-weight: 500;
+      font-weight: 600;
       display: block;
     }
     .title:hover { color: var(--accent); }
+    .ai-summary {
+      font-size: 13px;
+      color: #374151;
+      margin-top: 6px;
+      background: #f9fafb;
+      border-left: 3px solid #93c5fd;
+      padding: 5px 8px;
+      border-radius: 0 4px 4px 0;
+    }
     .snippet {
       font-size: 13px;
       color: var(--muted);
@@ -112,16 +141,24 @@
       overflow: hidden;
     }
     .tags {
-      margin-top: 6px;
+      margin-top: 7px;
       font-size: 12px;
       color: var(--muted);
       display: flex;
-      gap: 10px;
+      gap: 8px;
       align-items: center;
+      flex-wrap: wrap;
     }
     .badge {
       background: #eff6ff;
       color: #1d4ed8;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 11px;
+    }
+    .tag-chip {
+      background: #f3f4f6;
+      color: #4b5563;
       padding: 1px 6px;
       border-radius: 4px;
       font-size: 11px;
@@ -154,7 +191,7 @@
       <h1>全国停车政策与动态早报</h1>
       <div class="meta" id="meta">正在加载数据…</div>
       <div class="toolbar">
-        <input type="search" id="search" placeholder="搜索城市、县城、收费、共享、特许经营…" />
+        <input type="search" id="search" placeholder="搜索城市、县城、收费、共享、标签…" />
         <button class="btn active" id="btn-all">全部</button>
         <button class="btn" id="btn-starred">仅看标星</button>
         <button class="btn" id="btn-unread">仅看未读</button>
@@ -163,6 +200,10 @@
   </header>
 
   <main class="container">
+    <div class="brief-box" id="brief-box" style="display:none;">
+      <div class="brief-title" id="brief-title">每日总览</div>
+      <p class="brief-text" id="brief-text"></p>
+    </div>
     <div id="policy-list"></div>
     <details class="tender-box" id="tender-section" style="display:none;">
       <summary id="tender-summary">招投标 / 中标公告（点击展开）</summary>
@@ -214,10 +255,14 @@
         saveSet(READ_KEY, reads);
         card.classList.add("read");
       };
-
       content.appendChild(link);
 
-      if (item.snippet) {
+      if (item.summary) {
+        const aiBox = document.createElement("div");
+        aiBox.className = "ai-summary";
+        aiBox.textContent = "要点：" + item.summary;
+        content.appendChild(aiBox);
+      } else if (item.snippet) {
         const sn = document.createElement("div");
         sn.className = "snippet";
         sn.textContent = item.snippet;
@@ -226,7 +271,13 @@
 
       const tags = document.createElement("div");
       tags.className = "tags";
-      tags.innerHTML = `<span class="badge">${item.source || "资讯"}</span><span>${item.pub_date || ""}</span>`;
+      let tagHtml = `<span class="badge">${item.source || "资讯"}</span><span>${item.pub_date || ""}</span>`;
+      if (Array.isArray(item.tags)) {
+        item.tags.forEach(t => {
+          tagHtml += `<span class="tag-chip">#${t}</span>`;
+        });
+      }
+      tags.innerHTML = tagHtml;
       content.appendChild(tags);
 
       card.appendChild(starBtn);
@@ -240,7 +291,8 @@
         if (filterMode === "starred" && !stars.has(item.id)) return false;
         if (filterMode === "unread" && reads.has(item.id)) return false;
         if (q) {
-          const text = `${item.title} ${item.snippet || ""} ${item.source || ""}`.toLowerCase();
+          const tagText = Array.isArray(item.tags) ? item.tags.join(" ") : "";
+          const text = `${item.title} ${item.summary || ""} ${item.snippet || ""} ${item.source || ""} ${tagText}`.toLowerCase();
           return text.includes(q);
         }
         return true;
@@ -252,7 +304,7 @@
       const policyEl = document.getElementById("policy-list");
       policyEl.innerHTML = "";
       if (policies.length === 0) {
-        policyEl.innerHTML = `<div class="empty">当前筛选条件下暂无条目。如果是首次部署，请到 GitHub Actions 手动运行一次抓取任务。</div>`;
+        policyEl.innerHTML = `<div class="empty">当前筛选条件下暂无条目。</div>`;
       } else {
         const grouped = {};
         for (const item of policies) {
@@ -295,7 +347,6 @@
 
     document.getElementById("btn-all").onclick = () => setFilter("all");
     document.getElementById("btn-starred").onclick = () => setFilter("starred");
-    document.getElementById("btn-unread").classList.toggle("active", false);
     document.getElementById("btn-unread").onclick = () => setFilter("unread");
     document.getElementById("search").oninput = render;
 
@@ -305,12 +356,21 @@
         allItems = data.items || [];
         const meta = document.getElementById("meta");
         meta.textContent = data.updated_at
-          ? `最近更新：${data.updated_at} ｜ 累计收录 ${allItems.length} 条（本地保留标星与已读状态）`
-          : "尚未执行首次抓取，请到 GitHub Actions 手动运行一次 Daily Parking News。";
+          ? `最近更新：${data.updated_at} ｜ 累计收录 ${allItems.length} 条（本地保留标星与已读）`
+          : "尚未执行抓取。";
+
+        const briefs = data.daily_briefs || {};
+        const dates = Object.keys(briefs).sort().reverse();
+        if (dates.length > 0) {
+          const latestDate = dates[0];
+          document.getElementById("brief-title").textContent = `每日总览（${latestDate} · AI 梳理）`;
+          document.getElementById("brief-text").textContent = briefs[latestDate];
+          document.getElementById("brief-box").style.display = "block";
+        }
         render();
       })
       .catch(() => {
-        document.getElementById("meta").textContent = "加载 data.json 失败，请确认文件已上传至仓库根目录。";
+        document.getElementById("meta").textContent = "加载 data.json 失败。";
       });
   </script>
 </body>
