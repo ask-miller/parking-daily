@@ -29,7 +29,8 @@ INCLUDE_KEYWORDS = [
 
 EXCLUDE_KEYWORDS = [
     "招聘", "招考", "股市", "涨停", "概念股", "研报", "股价",
-    "停车场发生", "刮蹭", "纠纷", "命案", "被抓"
+    "停车场发生", "刮蹭", "纠纷", "命案", "被抓", "零部件",
+    "知名品牌", "申报通知", "展会", "论坛报名"
 ]
 
 TENDER_KEYWORDS = [
@@ -43,6 +44,14 @@ RSS_QUERIES = [
     "错时共享 停车 OR 停充一体",
     "停车场 特许经营 OR 招标 OR 中标",
 ]
+
+
+def today_bj() -> datetime.date:
+    return (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).date()
+
+
+def now_bj_str() -> str:
+    return (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).strftime("%Y-%m-%d %H:%M")
 
 
 def normalize_url(url: str) -> str:
@@ -79,6 +88,20 @@ def make_id(url: str, title: str) -> str:
     return hashlib.sha1(raw.encode("utf-8")).hexdigest()[:12]
 
 
+def extract_date(text: str, default_date: str) -> str:
+    m = re.search(r"(202\d[-/.年]\d{1,2}[-/.月]\d{1,2})", text)
+    if not m:
+        return default_date
+    d = re.sub(r"[./年月]", "-", m.group(1)).rstrip("-")
+    parts = d.split("-")
+    if len(parts) == 3:
+        try:
+            return f"{int(parts[0]):04d}-{int(parts[1]):02d}-{int(parts[2]):02d}"
+        except ValueError:
+            return default_date
+    return default_date
+
+
 def parse_bing_rss(query: str) -> list[dict]:
     encoded = urllib.parse.quote(query)
     url = f"https://www.bing.com/news/search?q={encoded}&format=rss&mkt=zh-CN"
@@ -86,6 +109,8 @@ def parse_bing_rss(query: str) -> list[dict]:
     resp.raise_for_status()
     root = ET.fromstring(resp.content)
     results = []
+    default_d = today_bj().isoformat()
+
     for item in root.findall("./channel/item"):
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
@@ -94,10 +119,11 @@ def parse_bing_rss(query: str) -> list[dict]:
         pub_date_raw = item.findtext("pubDate") or ""
         source = item.findtext("{http://www.bing.com/news}Source") or "新闻聚合"
 
-        pub_date = datetime.date.today().isoformat()
+        pub_date = default_d
         if pub_date_raw:
             try:
-                pub_date = parsedate_to_datetime(pub_date_raw).date().isoformat()
+                dt = parsedate_to_datetime(pub_date_raw)
+                pub_date = (dt + datetime.timedelta(hours=8)).date().isoformat()
             except Exception:
                 pass
 
@@ -118,10 +144,14 @@ def parse_bing_rss(query: str) -> list[dict]:
             "url": normalize_url(link),
             "source": source,
             "pub_date": pub_date,
-            "fetched_date": datetime.date.today().isoformat(),
-            "snippet": snippet[:160],
+            "fetched_date": default_d,
+            "snippet": snippet[:200],
             "category": category,
+            "worth_reading": "medium",
+            "city_tier": "",
             "summary": None,
+            "key_points": [],
+            "implication": None,
             "tags": []
         })
     return results
@@ -134,14 +164,20 @@ def parse_chinaparking(url: str, label: str) -> list[dict]:
     soup = BeautifulSoup(resp.text, "html.parser")
     results = []
     seen_local = set()
+    default_d = today_bj().isoformat()
 
     for a in soup.find_all("a", href=True):
         title = a.get_text(" ", strip=True)
         href = a["href"].strip()
-        if len(title) < 8 or len(title) > 90:
+
+        # 只保留真正的新闻详情页，过滤掉栏目/分类/零部件导航页
+        if not re.search(r"(newsid_\d+|/202\d|/article/|detail)", href, re.I):
+            continue
+        if len(title) < 10 or len(title) > 90:
             continue
         if not any(k in title for k in INCLUDE_KEYWORDS):
             continue
+
         full_url = urllib.parse.urljoin(url, href)
         if full_url in seen_local:
             continue
@@ -151,17 +187,13 @@ def parse_chinaparking(url: str, label: str) -> list[dict]:
         if not category:
             continue
 
-        parent_text = a.parent.get_text(" ", strip=True) if a.parent else ""
-        date_match = re.search(r"(202\d[-/.年]\d{1,2}[-/.月]\d{1,2})", parent_text)
-        if date_match:
-            d = re.sub(r"[./年月]", "-", date_match.group(1)).rstrip("-")
-            parts = d.split("-")
-            if len(parts) == 3:
-                pub_date = f"{parts[0]}-{int(parts[1]):02d}-{int(parts[2]):02d}"
-            else:
-                pub_date = datetime.date.today().isoformat()
-        else:
-            pub_date = datetime.date.today().isoformat()
+        # 尽量从父级或祖父级文本中提取真实发布日期
+        context_text = ""
+        if a.parent:
+            context_text += " " + a.parent.get_text(" ", strip=True)
+            if a.parent.parent:
+                context_text += " " + a.parent.parent.get_text(" ", strip=True)[:120]
+        pub_date = extract_date(context_text, default_d)
 
         results.append({
             "id": make_id(full_url, title),
@@ -169,17 +201,21 @@ def parse_chinaparking(url: str, label: str) -> list[dict]:
             "url": normalize_url(full_url),
             "source": label,
             "pub_date": pub_date,
-            "fetched_date": datetime.date.today().isoformat(),
+            "fetched_date": default_d,
             "snippet": "",
             "category": category,
+            "worth_reading": "medium",
+            "city_tier": "",
             "summary": None,
+            "key_points": [],
+            "implication": None,
             "tags": []
         })
     return results
 
 
-def summarize_with_gemini(target_items: list[dict], today_str: str) -> tuple[str | None, dict]:
-    """调用 Gemini 生成当日总览与单条摘要/标签。失败时安静降级，不中断入库。"""
+def summarize_with_gemini(target_items: list[dict], today_str: str) -> tuple[dict | None, dict]:
+    """调用 Gemini 做价值评级、深度要点拆解、运营启示与每日总览。"""
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key or not target_items:
         return None, {}
@@ -196,24 +232,46 @@ def summarize_with_gemini(target_items: list[dict], today_str: str) -> tuple[str
                 "pub_date": item.get("pub_date", ""),
                 "snippet": item.get("snippet", "")
             }
-            for item in target_items[:25]  # 每次最多汇总 25 条，控制体积
+            for item in target_items[:35]
         ]
 
-        prompt = f"""你是资深城市停车行业研究员，尤其关注三四线城市、县城与一线城市的实操差异。
-请基于以下 {today_str} 抓取到的停车政策与动态，严格按 JSON 格式返回结果（不要输出 Markdown 代码块标记，只输出纯 JSON）：
+        prompt = f"""你是拥有 15 年一线经验的城市智慧停车行业分析师，熟悉 B2G/国企协作、路侧与封闭场站运营、收费定价审批和停充一体化。
+你尤其重视三四线城市与县城的特色做法（因为大城市经验往往难以直接复制）。
 
+请基于以下 {today_str} 抓取到的候选资讯，完成两件事：
+1. **严格筛选与去噪**：对每条资讯给出阅读价值 `worth_reading`（high / medium / low）。
+   - `high`：有具体法规条例、国标参数、调价细则、免费时长/封顶规则、欠费清收机制、错时共享落地、县域创新做法。
+   - `medium`：有参考价值的建设动态、泊位增量、平台联网或行业观察。
+   - `low`：栏目汇总页、标题残缺无法判断内容、纯广告/宣传口号、无关泛资讯。
+2. **深度提炼（不编造数字）**：仅基于给定标题和摘要提炼，不捏造原文未出现的具体数字；信息不足就诚实说明侧重点。
+
+请严格输出纯 JSON（不要包含 ```json 或任何多余文字），格式如下：
 {{
-  "daily_overview": "用 2-3 句简明中文总结这批资讯最值得关注的核心动向、共性趋势或县域/地方亮点，客观务实，不空话。",
+  "daily_overview": {{
+    "headline": "一句话点出今天最值得记住的行业信号（25-45字，直击本质，不空话）",
+    "highlights": [
+      "关键动向 1：具体写清城市/规则/变化点",
+      "关键动向 2：重点关注非一线或共性运营趋势",
+      "关键动向 3（如有）：政策落地、标准或商业模式变化"
+    ],
+    "watch_out": "一句给运营者的务实提醒或值得追踪的切入点（如调价口径、投诉率控制、县域试点复盘）"
+  }},
   "items": [
     {{
-      "id": "原样返回对应 id",
-      "summary": "1-2 句提炼核心要点（不超过 70 字），基于标题和摘要，不要编造原文未提到的数字。",
-      "tags": ["1-2个简短标签，如：收费调整、法规条例、县域动态、错时共享、欠费追缴、国标平台、停充一体"]
+      "id": "原样返回 id",
+      "worth_reading": "high | medium | low",
+      "city_tier": "全国/省级 | 一线/重点 | 地级市 | 县域/区县",
+      "key_points": [
+        "要点1（简短有力，不超过 35 字）",
+        "要点2（不超过 35 字，如信息少可只写 1 条）"
+      ],
+      "implication": "一句话实操启示：这条动态对停车运营商、定价参考或地方落地有什么用？（不超过 55 字）",
+      "tags": ["1-2个简短标签，如：法规条例、收费调整、免费时长、错时共享、欠费追缴、国标平台、停充一体"]
     }}
   ]
 }}
 
-待整理列表：
+待分析列表：
 {json.dumps(payload_items, ensure_ascii=False, indent=2)}
 """
         resp = client.models.generate_content(
@@ -229,11 +287,17 @@ def summarize_with_gemini(target_items: list[dict], today_str: str) -> tuple[str
         item_map = {}
         for row in parsed.get("items", []):
             rid = row.get("id")
-            if rid:
-                item_map[rid] = {
-                    "summary": (row.get("summary") or "").strip() or None,
-                    "tags": [t.strip() for t in row.get("tags", []) if isinstance(t, str) and t.strip()][:3]
-                }
+            if not rid:
+                continue
+            kp = [p.strip() for p in row.get("key_points", []) if isinstance(p, str) and p.strip()][:3]
+            item_map[rid] = {
+                "worth_reading": row.get("worth_reading", "medium"),
+                "city_tier": (row.get("city_tier") or "").strip(),
+                "key_points": kp,
+                "summary": "；".join(kp) if kp else None,
+                "implication": (row.get("implication") or "").strip() or None,
+                "tags": [t.strip() for t in row.get("tags", []) if isinstance(t, str) and t.strip()][:3]
+            }
         return overview, item_map
     except Exception as e:
         print(f"[Warn] Gemini summarization skipped: {e}")
@@ -280,7 +344,7 @@ def main():
             source_status[key] = f"error: {type(e).__name__}"
 
     try:
-        cp_batch = parse_chinaparking("http://www.chinaparking.org/policy.html", "中国停车网")
+        cp_batch = parse_chinaparking("[http://www.chinaparking.org/policy.html](http://www.chinaparking.org/policy.html)", "中国停车网")
         source_status["中国停车网-政策"] = f"ok ({len(cp_batch)})"
         for item in cp_batch:
             u = normalize_url(item["url"])
@@ -293,21 +357,29 @@ def main():
     except Exception as e:
         source_status["中国停车网-政策"] = f"error: {type(e).__name__}"
 
-    cutoff = (datetime.date.today() - datetime.timedelta(days=MAX_DAYS)).isoformat()
+    cutoff = (today_bj() - datetime.timedelta(days=MAX_DAYS)).isoformat()
     merged = new_items + old_items
     merged = [i for i in merged if i.get("pub_date", "9999-99-99") >= cutoff]
 
-    # 对本次尚未生成摘要的政策/运营条目调用 Gemini 梳理
-    today_bj = (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).strftime("%Y-%m-%d")
-    pending_ai = [i for i in merged if i.get("category") != "tender" and not i.get("summary")]
-    overview, ai_map = summarize_with_gemini(pending_ai, today_bj)
+    # 优先对尚未做过深度拆解（没有 key_points）的政策/运营条目跑 AI 梳理
+    cur_date = today_bj().isoformat()
+    pending_ai = [
+        i for i in merged
+        if i.get("category") != "tender" and not i.get("key_points")
+    ]
+    overview, ai_map = summarize_with_gemini(pending_ai, cur_date)
 
     if ai_map:
         for item in merged:
             if item["id"] in ai_map:
-                item["summary"] = ai_map[item["id"]]["summary"]
-                if ai_map[item["id"]]["tags"]:
-                    item["tags"] = ai_map[item["id"]]["tags"]
+                res = ai_map[item["id"]]
+                item["worth_reading"] = res["worth_reading"]
+                item["city_tier"] = res["city_tier"]
+                item["key_points"] = res["key_points"]
+                item["summary"] = res["summary"]
+                item["implication"] = res["implication"]
+                if res["tags"]:
+                    item["tags"] = res["tags"]
         source_status["Gemini梳理"] = f"ok ({len(ai_map)} 条)"
     elif os.environ.get("GEMINI_API_KEY"):
         source_status["Gemini梳理"] = "skipped/fallback"
@@ -315,16 +387,22 @@ def main():
         source_status["Gemini梳理"] = "no key"
 
     if overview:
-        daily_briefs[today_bj] = overview
+        daily_briefs[cur_date] = overview
 
-    # 清理过期的 daily_briefs
     daily_briefs = {k: v for k, v in daily_briefs.items() if k >= cutoff}
 
-    merged.sort(key=lambda x: (x.get("pub_date", ""), x.get("fetched_date", "")), reverse=True)
-    now_bj = (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).strftime("%Y-%m-%d %H:%M")
+    worth_rank = {"high": 0, "medium": 1, "low": 2}
+    merged.sort(
+        key=lambda x: (
+            x.get("pub_date", ""),
+            -worth_rank.get(x.get("worth_reading", "medium"), 1),
+            x.get("fetched_date", "")
+        ),
+        reverse=True
+    )
 
     output = {
-        "updated_at": f"{now_bj} (北京时间)",
+        "updated_at": f"{now_bj_str()} (北京时间)",
         "new_count_last_run": len(new_items),
         "daily_briefs": daily_briefs,
         "source_status": source_status,
@@ -334,7 +412,7 @@ def main():
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Done. Added {len(new_items)} new items, summarized {len(ai_map)}, total {len(merged)}.")
+    print(f"Done. Added {len(new_items)} new items, analyzed {len(ai_map)}, total {len(merged)}.")
 
 
 if __name__ == "__main__":
