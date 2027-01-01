@@ -1,15 +1,64 @@
 {
-  "updated_at": "2026-12-31 08:11 (北京时间)",
-  "new_count_last_run": 85,
+  "updated_at": "2027-01-01 08:27 (北京时间)",
+  "new_count_last_run": 3,
+  "daily_briefs": {
+    "2027-01-01": "本批资讯集中反映岁末年初各地停车立法与收费调整密集落地，同时包含部分往期月度政策合集归档。保定、遵义、菏泽及海口等地集中施行地方停车管理条例或办法，连云港、营口同步调整城区政府定价收费标准，重点补齐三四线及区域城市基础法规与定价规范；北京、深圳、上海浦东和厦门等一线及重点城市则进一步深化分区动态计价、公园专项调价及配建标准等精细化调控，云南亦在省级层面推动路侧停车规范管理。"
+  },
   "source_status": {
     "RSS:停车收费 政策 OR 办": "error: ParseError",
     "RSS:路侧停车 OR 路内泊位": "error: ParseError",
     "RSS:智慧停车 县城 OR 县": "error: ParseError",
     "RSS:错时共享 停车 OR 停": "error: ParseError",
     "RSS:停车场 特许经营 OR ": "error: ParseError",
-    "中国停车网-政策": "ok (85)"
+    "中国停车网-政策": "ok (83)",
+    "Gemini梳理": "ok (25 条)"
   },
   "items": [
+    {
+      "id": "387d3f65ddc9",
+      "title": "2026年12月一批停车政策开始实施",
+      "url": "http://www.chinaparking.org/newsid_37077",
+      "source": "中国停车网",
+      "pub_date": "2026-12-31",
+      "fetched_date": "2027-01-01",
+      "snippet": "",
+      "category": "policy",
+      "summary": "汇总2026年12月起正式开始实施的一批国内停车行业相关政策。",
+      "tags": [
+        "政策汇总",
+        "法规条例"
+      ]
+    },
+    {
+      "id": "731c7731f008",
+      "title": "兰州3年新增公共停车泊位3.8万个",
+      "url": "http://www.chinaparking.org/newsid_37076",
+      "source": "中国停车网",
+      "pub_date": "2026-12-31",
+      "fetched_date": "2027-01-01",
+      "snippet": "",
+      "category": "policy",
+      "summary": "兰州市三年内累计新增公共停车泊位3.8万个，持续扩大城区公共停车供给。",
+      "tags": [
+        "泊位供给",
+        "地方动态"
+      ]
+    },
+    {
+      "id": "c8419f64080b",
+      "title": "上海市《浦东新区公共停车设施建设管理若干规定》将于2",
+      "url": "http://www.chinaparking.org/newsid_37073",
+      "source": "中国停车网",
+      "pub_date": "2026-12-31",
+      "fetched_date": "2027-01-01",
+      "snippet": "",
+      "category": "policy",
+      "summary": "上海市浦东新区出台公共停车设施建设管理若干规定，规范区域设施建管。",
+      "tags": [
+        "法规条例",
+        "建设管理"
+      ]
+    },
     {
       "id": "c8b86e832639",
       "title": "机械式停车设备配套零部件",
@@ -19,8 +68,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "涉及机械式停车设备配套零部件相关的行业资讯与技术资料。",
+      "tags": [
+        "机械停车",
+        "设施设备"
+      ]
     },
     {
       "id": "56fb15e1b541",
@@ -31,8 +83,10 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "天津市发布2026年版机动车停车管理办法，进一步完善地方停车治理制度。",
+      "tags": [
+        "法规条例"
+      ]
     },
     {
       "id": "f53fddff324c",
@@ -43,8 +97,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "厦门市制定建设项目停车设施配建标准，明确各类建设项目停车配建要求。",
+      "tags": [
+        "配建标准",
+        "法规条例"
+      ]
     },
     {
       "id": "eb96997451bf",
@@ -55,8 +112,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "深圳市发布关于优化公园停车收费政策的官方文件，调整公园停车收费机制。",
+      "tags": [
+        "收费调整",
+        "政策文件"
+      ]
     },
     {
       "id": "66f88e91586e",
@@ -67,8 +127,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "海口市出台2026年版停车场建设和管理办法，统筹规范停车场规划建设与运营。",
+      "tags": [
+        "法规条例",
+        "建设管理"
+      ]
     },
     {
       "id": "75156c5640ad",
@@ -79,8 +142,10 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "保定市人大公布停车管理条例，为当地停车秩序治理提供地方性法规依据。",
+      "tags": [
+        "法规条例"
+      ]
     },
     {
       "id": "6f28e666dbe4",
@@ -91,8 +156,10 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "遵义市发布2026年版停车场管理条例，规范全市停车场建设及日常管理。",
+      "tags": [
+        "法规条例"
+      ]
     },
     {
       "id": "ffdd83a6dc94",
@@ -103,8 +170,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "汇总2026年2月起正式开始实施的一批国内停车行业相关政策。",
+      "tags": [
+        "政策汇总",
+        "法规条例"
+      ]
     },
     {
       "id": "1e80a12b418d",
@@ -115,8 +185,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "汇总2026年1月起正式开始实施的一批国内停车行业相关政策。",
+      "tags": [
+        "政策汇总",
+        "法规条例"
+      ]
     },
     {
       "id": "1226f1b59801",
@@ -127,8 +200,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "汇总2025年11月起正式开始实施的一批国内停车行业相关政策。",
+      "tags": [
+        "政策汇总",
+        "法规条例"
+      ]
     },
     {
       "id": "5220aa8ef0b0",
@@ -139,8 +215,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "贵州遵义市停车场管理条例确定将于明年1月1日起正式施行。",
+      "tags": [
+        "法规条例",
+        "地方动态"
+      ]
     },
     {
       "id": "2df4f4c6057b",
@@ -151,8 +230,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "云南省就规范路侧停车管理公开征求意见，推进省级层面路内停车规范化。",
+      "tags": [
+        "路侧管理",
+        "政策征求"
+      ]
     },
     {
       "id": "e720de1dd75f",
@@ -163,8 +245,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "河北保定市停车管理条例确定将于明年1月1日起正式施行。",
+      "tags": [
+        "法规条例",
+        "地方动态"
+      ]
     },
     {
       "id": "12ae7c0b63f8",
@@ -175,8 +260,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "海南海口市停车场建设和管理办法于12月30日起正式施行。",
+      "tags": [
+        "法规条例",
+        "建设管理"
+      ]
     },
     {
       "id": "23af12862ffe",
@@ -187,8 +275,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "汇总全国范围内于2026年11月起开始正式实施的一批停车政策。",
+      "tags": [
+        "政策汇总",
+        "法规条例"
+      ]
     },
     {
       "id": "40485ab0f8af",
@@ -199,8 +290,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "山东菏泽市机动车停车管理条例确定将于明年1月1日起正式施行。",
+      "tags": [
+        "法规条例",
+        "地方动态"
+      ]
     },
     {
       "id": "07cb7cf08357",
@@ -211,8 +305,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "辽宁大连市就《大连市机动车停车场管理办法》面向社会公开征求意见。",
+      "tags": [
+        "法规条例",
+        "政策征求"
+      ]
     },
     {
       "id": "1745bdf3dada",
@@ -223,8 +320,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "江苏连云港拟对市区停车收费标准进行调整，优化城区停车收费体系。",
+      "tags": [
+        "收费调整",
+        "地方动态"
+      ]
     },
     {
       "id": "7aa324670084",
@@ -235,8 +335,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "河南郑州市就市区机动车停放服务收费管理办法公开征求社会意见。",
+      "tags": [
+        "收费调整",
+        "政策征求"
+      ]
     },
     {
       "id": "f5a838223b16",
@@ -247,8 +350,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "北京明确道路停车收费规则，实行分三类区域计价且夜间可动态调整。",
+      "tags": [
+        "收费调整",
+        "路侧管理"
+      ]
     },
     {
       "id": "47c10009e71e",
@@ -259,8 +365,10 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "深圳市发改委对全市公园停车收费政策进行优化调整。",
+      "tags": [
+        "收费调整"
+      ]
     },
     {
       "id": "23dff2485257",
@@ -271,8 +379,11 @@
       "fetched_date": "2026-12-31",
       "snippet": "",
       "category": "policy",
-      "summary": null,
-      "tags": []
+      "summary": "辽宁营口对主城区实行政府定价的停车场收费标准作出调整。",
+      "tags": [
+        "收费调整",
+        "地方动态"
+      ]
     },
     {
       "id": "1452ed96fe20",
