@@ -1,15 +1,1451 @@
 {
-  "updated_at": "2027-01-01 08:37 (北京时间)",
-  "new_count_last_run": 0,
-  "daily_briefs": {},
-  "source_status": {
-    "RSS:停车收费 政策 OR 办": "error: ParseError",
-    "RSS:路侧停车 OR 路内泊位": "error: ParseError",
-    "RSS:智慧停车 县城 OR 县": "error: ParseError",
-    "RSS:错时共享 停车 OR 停": "error: ParseError",
-    "RSS:停车场 特许经营 OR ": "error: ParseError",
-    "中国停车网-政策": "error: InvalidSchema",
-    "Gemini梳理": "skipped/fallback"
+  "updated_at": "2027-01-01 08:49 (北京时间)",
+  "new_count_last_run": 250,
+  "daily_briefs": {
+    "2027-01-01": {
+      "headline": "多城密集推行“限次短时免费+按分钟/阶梯计费”，路侧运营转向高周转与效率增收。",
+      "highlights": [
+        "关键动向 1：上海（15分钟工作日限次免费+长停阶梯+夜间降价）、成都（按分钟计费+每日两次半小时免费）、济南（政府定价场站免费不少于30分钟）与西安密集落地精细化调价。",
+        "关键动向 2：地级市与区县补位提速，咸阳出台机动车停车管理条例完善立法支撑，佛山西站优化临停费率，上海金山启动多部门联合查处道路停车欠费。",
+        "关键动向 3：B2G商业逻辑正从“首段高门槛收费”转向“短停让利促周转+长停累进分流+企业凭运营效率增收”。"
+      ],
+      "watch_out": "短时免费与分钟计费将摊薄路侧传统保底收入，三四线及区县运营商在配合调价时，务必同步争取“每日限次+多部门欠费联查”配套条款并升级清分系统。"
+    }
   },
-  "items": []
+  "source_status": {
+    "GNews:停车收费 政策 OR": "ok (90)",
+    "GNews:路侧停车 OR 路内": "ok (24)",
+    "GNews:智慧停车 县城 OR": "ok (49)",
+    "GNews:错时共享 停车 OR": "ok (51)",
+    "GNews:停车场 特许经营 O": "ok (39)",
+    "Bing:停车收费 政策 OR": "ok (0)",
+    "Bing:路侧停车 OR 路内": "ok (0)",
+    "Bing:智慧停车 县城 OR": "ok (0)",
+    "中国停车网-政策": "error: InvalidSchema: No connection adapters were found for '[",
+    "Gemini梳理": "ok (35 条)"
+  },
+  "items": [
+    {
+      "id": "0dce6ad7835c",
+      "title": "湖北全年新增城市停车泊位超10万个 智慧停车实现市州全覆盖 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRTkxNzFwZXl3SWVpeHRtcnVhdWNhN2Z6eE4zblQyYVlYRE1yMnRZclpiQ0lkX0RDWDVDZTJFdXUwb3JJQ2QzeDRpQjdqOFo0VG5OOTY2UFd2Um1xWmxpMHhLM2MyRFdXOEVRaXRPaExBY0E4aFdOaUhMWDgwWmlXUHYzSW9rNG45SEVQRw?oc=5",
+      "source": "",
+      "pub_date": "2026-12-31",
+      "fetched_date": "2027-01-01",
+      "snippet": "湖北全年新增城市停车泊位超10万个 智慧停车实现市州全覆盖 搜狐网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "037691158d07",
+      "title": "北京新增1.22万个共享车位、120个错时共享停车场 ！查询入口 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05enJLOW91bE42NmFQYnVNcDJlaW01eFp0RW9fbmFRcnQ1blRyN1NLZzROVkpXNGU4TVFLdlBhS09HRXA0bTliNWdjeks?oc=5",
+      "source": "",
+      "pub_date": "2026-12-29",
+      "fetched_date": "2027-01-01",
+      "snippet": "北京新增1.22万个共享车位、120个错时共享停车场 ！查询入口 凤凰网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "9c2afd7340bb",
+      "title": "海淀新增一处便民停车场！39个车位开放，就在—— - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQlVJblRyOFBTLUlvVDFWSG5LZXpCRVloNy1vb3FsX0UzVzFiNERLVVRIbEpsVTVwYVNlbUpjQm9IbTNud2VSazdyM2FKazZkWGdtMTZkX2RIa29jMm5yWlNFTHdGcnVUY2hDT0xqR0g5bG5VZzBXV3VVUG1zSXNuTnU1MlFBc1RWS2FjTjNwc25hUjA?oc=5",
+      "source": "",
+      "pub_date": "2026-12-28",
+      "fetched_date": "2027-01-01",
+      "snippet": "海淀新增一处便民停车场！39个车位开放，就在—— 京报网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "cfc3664fa10a",
+      "title": "珠海金湾机场停车免费几天？最新停车收费标准一览 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RMlhjWWVuUWNLOU14WnVYeGt1bHBTdW85RnZFTW1rOUphc0VlTGdqTS1UeUFyZzQ5ejI4cm14WEEweERuOWhna2VvLXQtZHlPVWlSX2R5VW8tc0E?oc=5",
+      "source": "",
+      "pub_date": "2026-12-28",
+      "fetched_date": "2027-01-01",
+      "snippet": "珠海金湾机场停车免费几天？最新停车收费标准一览 汽车之家",
+      "category": "policy",
+      "worth_reading": "low",
+      "city_tier": "地级市",
+      "summary": "汽车之家发布珠海金湾机场停车免费时长及收费标准汇总贴。；属车主消费问答式梳理，标题与摘要未给出实际免费天数及费率。",
+      "key_points": [
+        "汽车之家发布珠海金湾机场停车免费时长及收费标准汇总贴。",
+        "属车主消费问答式梳理，标题与摘要未给出实际免费天数及费率。"
+      ],
+      "implication": "信息颗粒度不足，仅可作为地级市机场临停与过夜定价查询线索。",
+      "tags": [
+        "枢纽场站",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "ae75a76d5dcd",
+      "title": "佛山西站P1、P2停车收费政策有变！临停更省钱！ - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1Ujl2N1Z2alZFbWY5bmszS01HelpIUWdkbVUtVmhCNVVXamU2Z09XSndQMlFPZTE2bndkV2FzS21OWUc5NWJQLUYyVHJmZU1jVE81T1VB?oc=5",
+      "source": "",
+      "pub_date": "2026-12-26",
+      "fetched_date": "2027-01-01",
+      "snippet": "佛山西站P1、P2停车收费政策有变！临停更省钱！ QQ News",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "地级市",
+      "summary": "佛山西站P1、P2停车场收费政策调整，临停费用有所下降。；标题未披露具体免费时长及阶梯费率，侧重枢纽接送客减负。",
+      "key_points": [
+        "佛山西站P1、P2停车场收费政策调整，临停费用有所下降。",
+        "标题未披露具体免费时长及阶梯费率，侧重枢纽接送客减负。"
+      ],
+      "implication": "地级市高铁枢纽通过降低临停成本加速接驳流转，减少站前违停拥堵。",
+      "tags": [
+        "收费调整",
+        "枢纽场站"
+      ]
+    },
+    {
+      "id": "19f3987454d4",
+      "title": "佛山西站P1、P2停车收费政策有变！临停更省钱！ - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeUg0dHhsTVRxVFBfdUNmMFVMb3ZaZmpXZkdaNjFJTG9lSDdqTE14c29fNzZmLXFRSE9YbFZYM2JMWnJiODBqdHRtWjlFeC10Y1A3bmFDQUNMVnQtRUd5VHdCcWVYV2EzcWE0c2hqRE0yM1l4dlo3c0xuekluOHZ5TzNvS3lUa0gyTHBhTQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-26",
+      "fetched_date": "2027-01-01",
+      "snippet": "佛山西站P1、P2停车收费政策有变！临停更省钱！ 搜狐网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "地级市",
+      "summary": "佛山西站P1、P2停车场调整收费政策，主打临停更省钱。；与同类转发信息一致，缺少具体调价幅度与时长参数。",
+      "key_points": [
+        "佛山西站P1、P2停车场调整收费政策，主打临停更省钱。",
+        "与同类转发信息一致，缺少具体调价幅度与时长参数。"
+      ],
+      "implication": "反映重点地级市交通枢纽普遍向“快进快出”低门槛临停定价倾斜。",
+      "tags": [
+        "收费调整",
+        "枢纽场站"
+      ]
+    },
+    {
+      "id": "692031b5f61e",
+      "title": "佛山西站P1、P2停车收费政策有变！临停更省钱 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54OC1BQ2lFY2tqdG1MbEpGaXNab21fNFBWeTFKWDFPbDRKMXNoU283Xy0wTUo5TjkzcjN4THpXRzRWMURyaEwyZXFFRXQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-26",
+      "fetched_date": "2027-01-01",
+      "snippet": "佛山西站P1、P2停车收费政策有变！临停更省钱 凤凰网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "地级市",
+      "summary": "凤凰网转发佛山西站P1、P2停车收费调整消息，临停成本降低。；摘要未提供具体新旧费率对比，侧重释放惠民信号。",
+      "key_points": [
+        "凤凰网转发佛山西站P1、P2停车收费调整消息，临停成本降低。",
+        "摘要未提供具体新旧费率对比，侧重释放惠民信号。"
+      ],
+      "implication": "同类枢纽场站可评估微调短停费率，通过提升车位周转弥补单次降价。",
+      "tags": [
+        "收费调整",
+        "枢纽场站"
+      ]
+    },
+    {
+      "id": "a283f4520584",
+      "title": "报道后｜三里河路东侧人行道清理违停车，挖掘周边停车资源 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PUnJTdDd2ZFNuYkZBZHMyeVpNUktENDVrV2dhOTNBUGw4YTZZQ3VsM3JuNGdmM3ZwUUZXWVJuTzNWTTJMR19rWDBYZl94ejh6YVJscVhUOW5RSEZyQk9KbXVrN0xJT3NqcUppN0RkdU1xQQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-26",
+      "fetched_date": "2027-01-01",
+      "snippet": "报道后｜三里河路东侧人行道清理违停车，挖掘周边停车资源 京报网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "8eef7f84b5e8",
+      "title": "物业进驻后停车依然乱，收费管理≠只收费不管理 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HOVk3ZDMtNG5yNTNaYk03OVBsVUk1Z1Y3UkV6NUdlY2JTaXl4cEVMbkprdWR2OXR2WUxHTjBJeGJ1bEpiZEN6VWR2VGtUZmJrOWduOVhrR011bWVMTHlSR3dLWS01aWJpeW9iUWhpY3NkUQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-25",
+      "fetched_date": "2027-01-01",
+      "snippet": "物业进驻后停车依然乱，收费管理≠只收费不管理 京报网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "2674e12cdb7d",
+      "title": "延长免费停车时限，成都部分路段停车收费方式有变 丨政策翻译机 - 四川新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qa1d4NnIyOEZJTElISDJja1ZJYjNOeWdaRUdhSjFBY3B2RVZzdFcxWHBIb1ZVQ25jcnMwa0pzTDZIN29pY0RLT3N2Vmo3NkRrbzUxMUYybWhfb21hTmlseFRCUQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-24",
+      "fetched_date": "2027-01-01",
+      "snippet": "延长免费停车时限，成都部分路段停车收费方式有变 丨政策翻译机 四川新闻",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "成都部分路段延长免费停车时限，并同步调整停车收费方式。；标题属政策解读导引，具体分钟数需结合同步试点新闻交叉印证。",
+      "key_points": [
+        "成都部分路段延长免费停车时限，并同步调整停车收费方式。",
+        "标题属政策解读导引，具体分钟数需结合同步试点新闻交叉印证。"
+      ],
+      "implication": "片区试点“延长免费+改计费”降低舆论阻力，适合地方分步推进路侧改革。",
+      "tags": [
+        "免费时长",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "4f3b816bf15b",
+      "title": "咸阳出台机动车停车管理条例 - gjnews.cn",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzUWxkVXpWV2lyd1Q4S2VSQ2xpUndXRC10QzJfb2xrLURJcEE3SlFHWDJySVNGbXpYaW5LMjQ2djByZHFhdU8xQXZTLTFoNnpzb0RB?oc=5",
+      "source": "",
+      "pub_date": "2026-12-24",
+      "fetched_date": "2027-01-01",
+      "snippet": "咸阳出台机动车停车管理条例 gjnews.cn",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "地级市",
+      "summary": "咸阳正式出台机动车停车管理条例，补齐地级市停车专门立法。；摘要未披露条例具体罚则与权属条款，需后续追踪正式文本。",
+      "key_points": [
+        "咸阳正式出台机动车停车管理条例，补齐地级市停车专门立法。",
+        "摘要未披露条例具体罚则与权属条款，需后续追踪正式文本。"
+      ],
+      "implication": "三四线城市路侧特许经营与欠费追缴，往往高度依赖地方法规条例授权。",
+      "tags": [
+        "法规条例"
+      ]
+    },
+    {
+      "id": "1f3ece0f7ed5",
+      "title": "延长免费停车时限，成都部分路段停车收费方式有变 丨政策翻译机 - 川观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ueXhNU3YzZWd3X09OaktWQmd0ajZKLWgzZ1ZJTjFBVkxrOWN3NmkzYmNtVlZoVTE2cEtDcm50ZnJSZUtVR091TXN0anNlUQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-24",
+      "fetched_date": "2027-01-01",
+      "snippet": "延长免费停车时限，成都部分路段停车收费方式有变 丨政策翻译机 川观新闻",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "川观新闻解读成都部分路段延长免费时限及收费方式调整政策。；标题未给出具体免费分钟数，属省级党媒对成都新政的政策翻译。",
+      "key_points": [
+        "川观新闻解读成都部分路段延长免费时限及收费方式调整政策。",
+        "标题未给出具体免费分钟数，属省级党媒对成都新政的政策翻译。"
+      ],
+      "implication": "官方“政策翻译”式宣传有助于降低市民投诉率，值得地方国企运营方借鉴。",
+      "tags": [
+        "免费时长",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "dd830fee5b2c",
+      "title": "成都试点停车计费新模式：计费时长按分钟计算，每车每天享受两次半小时临停免费 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kQ3RIWVlyVGlhRThjSUZqa0NlWlhiUUI5dkNrNzI5bDQ5czl3V3paTW1MRnNhVXhpWGVTWldXbDhYTS1kclRwZXJoeDU?oc=5",
+      "source": "",
+      "pub_date": "2026-12-24",
+      "fetched_date": "2027-01-01",
+      "snippet": "成都试点停车计费新模式：计费时长按分钟计算，每车每天享受两次半小时临停免费 凤凰网",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "成都试点计费新模式：计费时长按分钟计算，告别粗放进位。；同步实行每车每天享受两次半小时临停免费。",
+      "key_points": [
+        "成都试点计费新模式：计费时长按分钟计算，告别粗放进位。",
+        "同步实行每车每天享受两次半小时临停免费。"
+      ],
+      "implication": "“按分钟计费+每日两次半小时免费”对平台清分与账单透明化提出极高要求。",
+      "tags": [
+        "按分钟计费",
+        "免费时长"
+      ]
+    },
+    {
+      "id": "0c50b4be8270",
+      "title": "成都试点停车计费新模式：时长按分钟算 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5taEo2MGxQdXNEWHJTcENmbXNhR2IyempvX2NYQ3FYb1pXWEMyV205aERlTWZOZXhTSXpLai0xaUthR2Z3dVFEQkZoM3Y?oc=5",
+      "source": "",
+      "pub_date": "2026-12-24",
+      "fetched_date": "2027-01-01",
+      "snippet": "成都试点停车计费新模式：时长按分钟算 凤凰网",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "成都试点按分钟计算停车时长的新计费模式，细化计费颗粒度。；属同一试点核心亮点的精简报道，未重复列出每日免费次数。",
+      "key_points": [
+        "成都试点按分钟计算停车时长的新计费模式，细化计费颗粒度。",
+        "属同一试点核心亮点的精简报道，未重复列出每日免费次数。"
+      ],
+      "implication": "按分钟计费消除跨档位进位争议，有助提升车主主动缴费意愿与口碑。",
+      "tags": [
+        "按分钟计费",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "beb67cb6f270",
+      "title": "道路安全风险突出，新西兰南岛城堡山停车收费临时暂停至1 月中旬_丹佛_新闻 - 华人头条",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrSWpsWmpQV2ZPOFJnN2lvZXBnLURlTERXa1hXQ3dlWnNLU3VEWGwzZkZ2ZTlQdC0wZXhOYUJKSWVJZ1BsRGduNXhmNW0wdHd0bDJOUGNoZkdlR0E4emc?oc=5",
+      "source": "",
+      "pub_date": "2026-12-24",
+      "fetched_date": "2027-01-01",
+      "snippet": "道路安全风险突出，新西兰南岛城堡山停车收费临时暂停至1 月中旬_丹佛_新闻 华人头条",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "1da89fda7c3a",
+      "title": "聚焦10件群众期盼事丨破解“停车难” 南充多向发力让出行更顺畅 - 川观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KcEVFdWw1NE5fY3czLU00N3FodDU1SjlaT3RmbTRYWm5Ka29CSy1MYzNqNHRmZFZ5bFUxVFl2bl9HU3p5VUNHMERvS0dOQQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-24",
+      "fetched_date": "2027-01-01",
+      "snippet": "聚焦10件群众期盼事丨破解“停车难” 南充多向发力让出行更顺畅 川观新闻",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "20f9cb78a1f1",
+      "title": "北京中心城区新增超万个错时共享车位 - 中国青年网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xdHo4N1ZBdWFMWklWcDFnY3B3VkFIb1NpSTBsTl84OXpJai1EWVJqVkpnNFdCWE4zZmJpeTRiZnBqeEhpZGJTbGtQaHl0cjZwM1NkeWNndElVMngwS2pVanJsNHg?oc=5",
+      "source": "",
+      "pub_date": "2026-12-23",
+      "fetched_date": "2027-01-01",
+      "snippet": "北京中心城区新增超万个错时共享车位 中国青年网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "577303041e23",
+      "title": "北京中心城区新增120个错时共享停车场，来查查您家周边有没有—— - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SMnYxcVU3Rk13UzQ2Y2lPd3dxUG5ic3pfc1ZYVDZvSlllRGVtRUZUVTFHMGp2Q29Kbl9VaFByRm02bktpWmw2X1lwY0IxMHl1TU1MMG5B?oc=5",
+      "source": "",
+      "pub_date": "2026-12-23",
+      "fetched_date": "2027-01-01",
+      "snippet": "北京中心城区新增120个错时共享停车场，来查查您家周边有没有—— QQ News",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "16a46f38814f",
+      "title": "12月31日起，大庆8个路段启动路侧停车收费；一商城停车场启动收费！ - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yUEtFdVZpeTR2d0pBRUdPWlBRUVg3SG5uWWZiTlVTY3dtbE5KeGpoXzBGNUJrQXlZd2dTeXlTSzFRVFVrVDB0V1RYZ0hvX21lTGF6aGZvYUh4NmdRSkF1dw?oc=5",
+      "source": "",
+      "pub_date": "2026-12-22",
+      "fetched_date": "2027-01-01",
+      "snippet": "12月31日起，大庆8个路段启动路侧停车收费；一商城停车场启动收费！ ThePaper.cn",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "4f2e7855936c",
+      "title": "大庆8条路段+中央商城停车场，将启动停车收费 - 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RczNHM19zZlpya0F2bGZEY2VnWExfVmp0OWtWam11dEp5dHR1dDh1X1BhUW95Q1RhZm0yWGdZV1RVRGtoTE1hLUhQUUhYTXlmcWdSdmJ3?oc=5",
+      "source": "",
+      "pub_date": "2026-12-22",
+      "fetched_date": "2027-01-01",
+      "snippet": "大庆8条路段+中央商城停车场，将启动停车收费 腾讯新闻",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "c76819291111",
+      "title": "12月31日起，大庆新增8条路段启动停车收费！萨尔图中央商城同步收费 - 凤凰网黑龙江",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xckt4b3VrLWNyWGluOHE3WElYN0pORlAyN2Y5WTZvYl9xV0RlSTQwVVB3eHg0S3VKbGdiSkFmNGJXVjJ4QTVxa3lsQQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-22",
+      "fetched_date": "2027-01-01",
+      "snippet": "12月31日起，大庆新增8条路段启动停车收费！萨尔图中央商城同步收费 凤凰网黑龙江",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "87d1483ca626",
+      "title": "大庆8条路段+中央商城停车场，将启动停车收费 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hdWJCNS0xSTBSZE93b0pXUkk3WGJHR2VTUWpjSEdHTE9WZnM2YkNqZm12OW1LdWNERUJ4SndNTGVwa2taS084WHlTR3I?oc=5",
+      "source": "",
+      "pub_date": "2026-12-22",
+      "fetched_date": "2027-01-01",
+      "snippet": "大庆8条路段+中央商城停车场，将启动停车收费 凤凰网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "59e8d8854b0c",
+      "title": "提醒！大庆8条路段+中央商城停车场，将启动停车收费 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4Q20zUEpheUdvckpwQW83OGY0RFlTRl91SWZGc3h3QVptajNBUm9GMk1DYnBIVmN3aDZrX0poU0pmMGZmWnlySW9oRGQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-22",
+      "fetched_date": "2027-01-01",
+      "snippet": "提醒！大庆8条路段+中央商城停车场，将启动停车收费 凤凰网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "a89b69fadbc9",
+      "title": "辖区单位部分车位向居民开放，错时共享新增1.22万个车位 中心城区新增120个错时共享停车场 - 北京市人民政府门户网站",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkeXR1MmtSY055SC1kY1dteHlUbERVZ0NOaG1ZNXRLX1hPNVBSVGNCRnVCbDBOZHlhdXJDV2ZLR0FDTGQ2ZENfeHY1ZUE3YXZvOTBITldtclRxeVh4MF9OYmxLdm5fNVZxWTZfLTZZcFVheVhsQ1dVZVB6djZ3X0U?oc=5",
+      "source": "",
+      "pub_date": "2026-12-22",
+      "fetched_date": "2027-01-01",
+      "snippet": "辖区单位部分车位向居民开放，错时共享新增1.22万个车位 中心城区新增120个错时共享停车场 北京市人民政府门户网站",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "e4252a014912",
+      "title": "北京市消协提示：停车催缴短信不乱点，别因停车费多花冤枉钱 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tZEk2SVA1NmVLbmlsd3ZoSlBfVGljcTRTM1dVTmZtd09nbEFySDNPS3dDYXFXdHFKMldPQVNJdGVWOGQ2d1JIR3NjeHJ5YkY0TmNFUmJXRGxDY29MN25QUEdzdk5fTUtTQVhwVzVMWlc0R0ZBTUZPUjlkLThENGs?oc=5",
+      "source": "",
+      "pub_date": "2026-12-21",
+      "fetched_date": "2027-01-01",
+      "snippet": "北京市消协提示：停车催缴短信不乱点，别因停车费多花冤枉钱 京报网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "f8dd6fa43274",
+      "title": "濮阳这条路路侧停车泊位恢复收费 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RNnVvdGxNWmdrVVE3NU9VQmFZazIzTl9NYnNhbEpLN0d3VHBPSjBaWjZWQU5KQ0Zmak5zZWhNeWlRdVJuYTFTMDRmTXg?oc=5",
+      "source": "",
+      "pub_date": "2026-12-19",
+      "fetched_date": "2027-01-01",
+      "snippet": "濮阳这条路路侧停车泊位恢复收费 凤凰网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "734a31bb4505",
+      "title": "“错时共享”破题停车难 - 黑龙江日报",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lMVlwZlZsSDZiMEFBWUVXUTkxeUxtcTFydjNrbmJVTWNta3dlN2JWb1ZJaHJKSzZwM3o5amd2cWZ0NTdHbUQyaVNjZ09xMThWZHlVei1qRVNCMElzdjNKZ3U2c2QyUUNPU1lKbEFzOFpCQTRn?oc=5",
+      "source": "",
+      "pub_date": "2026-12-18",
+      "fetched_date": "2027-01-01",
+      "snippet": "“错时共享”破题停车难 黑龙江日报",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "03a294803279",
+      "title": "南湾湖开放空间工程招标拟设停车场巴士站 - TDM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPclVFZEdJVHBsblZ2S2MtdnBjQTd1VlBLOTJBUGRIZGxia0d5bG5oUGZlUFN5aDVoR1VadFIxUWYxYmNRamE5Qzd5bnpPTnJnNWJ3eTNhNnl4aW5Ob1NfV2o1cDUtdGk3OTJqVEJZYjhQSHhFZnZ5Q0xTdmVwa29nWjhGVFJxa0F6dC1ybUp4RDA4UE0?oc=5",
+      "source": "",
+      "pub_date": "2026-12-15",
+      "fetched_date": "2027-01-01",
+      "snippet": "南湾湖开放空间工程招标拟设停车场巴士站 TDM",
+      "category": "tender",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "d3c42da93c01",
+      "title": "公交场站“腾”出泊位 城市停车“共享”破题 - 黑龙江日报",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10Uy1XWmZqelhmUmlPdmZ0U1N0NmU4X19haVN0eUdIQnIxTm1zNHdhcUpwM2RLbkxzclZQRWNZZUNRLXlZcmZzNGpjaDVTOWoxTnZRMkVUUEdxT3BVcXl6TlVCRlJvalk1eEo1Y0E4Qy1Ob3Bf?oc=5",
+      "source": "",
+      "pub_date": "2026-12-14",
+      "fetched_date": "2027-01-01",
+      "snippet": "公交场站“腾”出泊位 城市停车“共享”破题 黑龙江日报",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "eedaa2d9a425",
+      "title": "官方回应停车7小时被收费217.5元，高额停车费对游客影响多大？ - 房天下",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kSHkyeFpvOWtnTEpjRUdfZW80WlJpVTBPel83YzFNR1F0ekNqNGdLUl9rWVluWTJhY3pIS2h1SEFBektkZEtQQzlPNHQ4WTlabFpDUzVMaw?oc=5",
+      "source": "",
+      "pub_date": "2026-12-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "官方回应停车7小时被收费217.5元，高额停车费对游客影响多大？ 房天下",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "677b24b1169b",
+      "title": "南湾湖开放空间工程招标 拟增巴士站建停车场 - TDM",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdVlEUlZWLTNpcUF2UFBCZG5Zek8zY29mcjdoNmdFYVVxNGh3OHRjazluZEs5MjhHNGRLTWw0eFN3R0tGZG5zRi0zQU1oanczWHFFTmxQNW9nbUxFdjdsMTBGVG42UVBLMkdYMURmZnk4UTZfRUY1YVJRbl9DaHZkMkdGd3BKUDlxRnZ3cGV4Zld1S2ZF?oc=5",
+      "source": "",
+      "pub_date": "2026-12-09",
+      "fetched_date": "2027-01-01",
+      "snippet": "南湾湖开放空间工程招标 拟增巴士站建停车场 TDM",
+      "category": "tender",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "306e8225b714",
+      "title": "上海迪士尼度假区停车最省钱的办法，看完再走 - 微博",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmg4c0xBRmNwWXdTTmtKUWdEZG1xZFRiU3ZSWjhJM0t0S2xndGUzVWY4aV9KOWY0dFRsZzk0aEdxMG1fcWxOaTA4RFZuc3FPYlc5TFQwYVpiMjFlWmY3amItLWMwWUFTMkVfdGlFRVREc0RiTEVfOEpyaGRsQUJPbzNJMUlPUQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-08",
+      "fetched_date": "2027-01-01",
+      "snippet": "上海迪士尼度假区停车最省钱的办法，看完再走 微博",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "6287bf4f9156",
+      "title": "5元的停车费，平台敢收你7元！起底路侧停车收费“李鬼代缴” - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDUHNsdnJEUl9CalNuRGxKSlpuMElQNzhUSVVPTXpKRThIdDBuUDhCWTlxQkZUMHlDSTB3WUg5UnpKS1FzRXBWZkpiS3VrUWcyQmxzSFZ0aUZhZzJaZXRzUUdjYUg0RTdZczFEQUd3RWlWUQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-04",
+      "fetched_date": "2027-01-01",
+      "snippet": "5元的停车费，平台敢收你7元！起底路侧停车收费“李鬼代缴” 京报网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "1e2afaec833b",
+      "title": "一条停车催缴短信，悄悄加价超五成？起底路侧停车收费“李鬼代缴”生意经 - 新湖南",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4UWdyQlZsc19QYUVPYmJ2dVlnLWFwUDMySGVTZGFVUU5wN0NfQUQtWGc1QldhV2d0OXhHeV81VU9MZkxMNzNHRnNaRHdQR0ctanNrcFdHSDhYRFYxZjY3Szdaano2QQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-04",
+      "fetched_date": "2027-01-01",
+      "snippet": "一条停车催缴短信，悄悄加价超五成？起底路侧停车收费“李鬼代缴”生意经 新湖南",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "d56aed419e87",
+      "title": "5元的停车费，平台敢收你7元！起底路侧停车收费“李鬼代缴” - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92dF9hdEZGMTRQMjVaUmd3Z2t2Z0lJT3I4VlZqRGY4LXJyT2s4blI5VlN4WUlVTWNIQnRsNmJSQ1hqTUZLUmhHZmZkZGlBWWdvMVRxbk93?oc=5",
+      "source": "",
+      "pub_date": "2026-12-04",
+      "fetched_date": "2027-01-01",
+      "snippet": "5元的停车费，平台敢收你7元！起底路侧停车收费“李鬼代缴” QQ News",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "b14875f40a9c",
+      "title": "海量财经丨济南停车收费新规落地记者实探：停车半小时内免费_山东新闻 - 大众网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyWWt2QVdTN0dXTmFjQlZwWGxCMUUzaHoxdXFWQlM2b2Q3empjaFB5ZUdudlhtcGUyYmw3ZTVLX3BaQVdCSGNXMWtkS01GTzhzb3h2d2N4RUN4TmdnNVhCX21tSUhuUkRl?oc=5",
+      "source": "",
+      "pub_date": "2026-12-02",
+      "fetched_date": "2027-01-01",
+      "snippet": "海量财经丨济南停车收费新规落地记者实探：停车半小时内免费_山东新闻 大众网",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "记者实探济南停车收费新规落地情况，半小时内免费已开始执行。；验证了济南30分钟免费新规的实际执行度，未附违约惩罚细节。",
+      "key_points": [
+        "记者实探济南停车收费新规落地情况，半小时内免费已开始执行。",
+        "验证了济南30分钟免费新规的实际执行度，未附违约惩罚细节。"
+      ],
+      "implication": "媒体暗访倒逼场站公示牌与道闸系统同步改造，避免政策悬空引发投诉。",
+      "tags": [
+        "免费时长",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "b5dd31090db0",
+      "title": "不缴道路停车费？金山多部门联合查处…_上观新闻 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hdFhoSnlBb1J2R2UtOGMzSEJrc1hjdnA2czhwemRZeVRXVUtJSkJJZzVya3hrS1RuNWVLTHZ1c0o4b2g1a0gxaUEtTnBnaWxiblBsY2gxQkxEOTQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-02",
+      "fetched_date": "2027-01-01",
+      "snippet": "不缴道路停车费？金山多部门联合查处…_上观新闻 上观",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "县域/区县",
+      "summary": "上海金山区针对不缴道路停车费行为，开展多部门联合查处。；摘要未披露具体追缴罚则金额，重点凸显跨部门执法协同机制。",
+      "key_points": [
+        "上海金山区针对不缴道路停车费行为，开展多部门联合查处。",
+        "摘要未披露具体追缴罚则金额，重点凸显跨部门执法协同机制。"
+      ],
+      "implication": "欠费追缴是区县路侧盈利命门，城管、交警与征信联合执法比单纯催缴管用。",
+      "tags": [
+        "欠费追缴",
+        "法规条例"
+      ]
+    },
+    {
+      "id": "8de92a52a579",
+      "title": "库克山车位一早告急，沿路车辆扎堆，停车收费政策引讨论_苏里南_新闻 - 华人头条",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ad2pfdUc4SHQxanllSTRLcVRid3liNFAzel9nUy1xbmtJU2lMbENUWk9sR3YzcHk0WElqYkU0VFF1VFlocV9Ia3RwVENhNzlId3d0ZGRzUUdOU1JoTXpF?oc=5",
+      "source": "",
+      "pub_date": "2026-12-01",
+      "fetched_date": "2027-01-01",
+      "snippet": "库克山车位一早告急，沿路车辆扎堆，停车收费政策引讨论_苏里南_新闻 华人头条",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "6e08c4f6e395",
+      "title": "著名景点挤爆了！收费停车场“一位难求”，还有8处景点即将收费 - 新西兰中文先驱网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaZHBtMzNDcnlmaGU1WU5LcEx2ZnFkWGI2U1ZBaW9NZ1U4TWRXVHVoeEd2MGw3b0FTd1M5YUpkM294MEpNNXRhUmwza2JWV05TVE1FTFYzVDdaZjFsRTBVaWtPOWs0SjhQeFZiOWFZdEtKQm1TVVB0bg?oc=5",
+      "source": "",
+      "pub_date": "2026-12-01",
+      "fetched_date": "2027-01-01",
+      "snippet": "著名景点挤爆了！收费停车场“一位难求”，还有8处景点即将收费 新西兰中文先驱网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "781588dbd0f9",
+      "title": "免费停车有时间“底线”，充电停车收费更明确，12月1日起济南这项新规正式实施 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTVFoTXRISE5DbGxZWkNMaTBqbGRCN2U3ZEFKUnlXMVdnajFJYW5zcVBJbFhwalA2d2ptSjktS3Rmd1RncE5CcUdDNGdLd2FLRXF6Tk16RUNoTE41anBvYS1RcUxQMGI0MFItdnBwVVlrR3M4TGVmdFZNenp2Z0JuaE5KVkpqRlJRR0U4WA?oc=5",
+      "source": "",
+      "pub_date": "2026-11-30",
+      "fetched_date": "2027-01-01",
+      "snippet": "免费停车有时间“底线”，充电停车收费更明确，12月1日起济南这项新规正式实施 搜狐网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "0beee484fb4a",
+      "title": "深圳优化公园停车收费政策 - 深圳政府在线",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKNHlxX2tpTmZ6MlhycVQwZFFOdElYN1R5YjhhNWZLcjkzWUFJR25WV1lfUXVEVTBOQzUyOHcxSW9ZREN5aEZUNHpLQWpTeUs4cTZfd2xLTXc1MWNac2M5cVhJRmdOQ29mT1BVV2ZSRWl0STVZYnpR?oc=5",
+      "source": "",
+      "pub_date": "2026-11-27",
+      "fetched_date": "2027-01-01",
+      "snippet": "深圳优化公园停车收费政策 深圳政府在线",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "深圳政府在线发布优化公园停车收费政策动态，推动景区收费规范。；与发改城管联合通知对应，摘要未包含具体预约或免费时长数字。",
+      "key_points": [
+        "深圳政府在线发布优化公园停车收费政策动态，推动景区收费规范。",
+        "与发改城管联合通知对应，摘要未包含具体预约或免费时长数字。"
+      ],
+      "implication": "城市公园场站普遍面临节假日潮汐拥堵，差异化定价是核心疏导抓手。",
+      "tags": [
+        "收费调整",
+        "封闭场站"
+      ]
+    },
+    {
+      "id": "cc3afec4998d",
+      "title": "深圳市发展和改革委员会 深圳市城市管理和综合执法局关于优化我市公园停车收费政策的通知 - 深圳政府在线",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGY0dy1zRHRzeW1fUnMxSkN6Ukh6U05VQXFsOHA2ZXZpQUR2VkEyVy1weERuWVpGTzY2azVMR0lMM1FrTWpBRnhwXzhzQkhlSWxsYnVqREJvaldqalZIbVlyMmJTZlR2NGlkbk41b0QzUElBdTR5MG9Qd1ZuOFJUXw?oc=5",
+      "source": "",
+      "pub_date": "2026-11-26",
+      "fetched_date": "2027-01-01",
+      "snippet": "深圳市发展和改革委员会 深圳市城市管理和综合执法局关于优化我市公园停车收费政策的通知 深圳政府在线",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "深圳发改委与城管局联合发文，优化全市公园停车收费政策。；仅见通知标题，具体优惠时段与收费标准需查阅正文细则。",
+      "key_points": [
+        "深圳发改委与城管局联合发文，优化全市公园停车收费政策。",
+        "仅见通知标题，具体优惠时段与收费标准需查阅正文细则。"
+      ],
+      "implication": "景区公园属于民生敏感封闭场站，发改与城管联合发文模式利于合规落地。",
+      "tags": [
+        "收费调整",
+        "封闭场站"
+      ]
+    },
+    {
+      "id": "74b2ee20b7d3",
+      "title": "停车收费告别向上取整！江苏这里率先探索分钟级精准计费 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82NGJPdlhyUzRreVdGVVhxbldzcmp1ZXBtOXNrS0owaWpOMm1WajAzUlA4YzQzMXVGajNwOVlrY1dyYWJPTm1TRlNTVXRQQWlQZkE?oc=5",
+      "source": "",
+      "pub_date": "2026-11-26",
+      "fetched_date": "2027-01-01",
+      "snippet": "停车收费告别向上取整！江苏这里率先探索分钟级精准计费 Sohu",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "91abfc01966b",
+      "title": "“既保障合理定价，又让企业凭效率增收”——多地优化停车收费政策观察 - 经济参考报",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqanpnVmpUNDc3Qnpjc2E5dnNJOWdjejh0R25uVkc4ZDJ3YV9fZ1hqQWlWRWFaTmYwQ0Y2bFlHa2drdzd3NE1DMEgtS2w1b1hVd1hHaVpWVUJYN0RLNFRma3F6bnZOUzZULVdnaE1WdktzbFVpblVVTg?oc=5",
+      "source": "",
+      "pub_date": "2026-11-24",
+      "fetched_date": "2027-01-01",
+      "snippet": "“既保障合理定价，又让企业凭效率增收”——多地优化停车收费政策观察 经济参考报",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "全国/省级",
+      "summary": "经济参考报观察多地调价：兼顾合理定价与企业凭效率增收。；未详述具体案例数字，重点剖析政企收益平衡机制。",
+      "key_points": [
+        "经济参考报观察多地调价：兼顾合理定价与企业凭效率增收。",
+        "未详述具体案例数字，重点剖析政企收益平衡机制。"
+      ],
+      "implication": "指明B2G运营核心：告别粗放涨价，依靠周转率与精益运维保收益。",
+      "tags": [
+        "行业观察",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "2f15b477f426",
+      "title": "株洲缓解停车难，你感受到这些变化了吗？ - 新湖南",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WLXo3TFk0d0ZibEU5U3VSYTNUb0JiM1pyVEVJUkEwQ0d5N21RelA1R1BCNzd3WlFMcnRDVlc0eUU4T2g4eFRjdjBRbndnQWpldWduaVpZNWJpQURsOXZz?oc=5",
+      "source": "",
+      "pub_date": "2026-11-20",
+      "fetched_date": "2027-01-01",
+      "snippet": "株洲缓解停车难，你感受到这些变化了吗？ 新湖南",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "361957e31158",
+      "title": "上海道路停车收费新政今日起施行，松江如何推进？ 热点问答来了2026-11-19 - 上海市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOGhFYWpFMmVFV3o1WHNXVFA2STE0a0tMcldkdkhNREJ6VG5vcklpdEE5cTAzczZaY05vc0ZGc0pybVFPcWViWlVCSW9DbTR4dEE0Q2x1LXg5QWxEX2hJZzhaV3pGc0tyOFVrZW5xY2JnbHdHRmY2UTByeXN0d2FkbUhiMjEzYmlWcmc?oc=5",
+      "source": "",
+      "pub_date": "2026-11-19",
+      "fetched_date": "2027-01-01",
+      "snippet": "上海道路停车收费新政今日起施行，松江如何推进？ 热点问答来了2026-11-19 上海市人民政府",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "县域/区县",
+      "summary": "松江区于11月19日发布道路停车收费新政推进热点问答。；未展示具体问答条款，侧重郊区落地初期的公众疑难解答。",
+      "key_points": [
+        "松江区于11月19日发布道路停车收费新政推进热点问答。",
+        "未展示具体问答条款，侧重郊区落地初期的公众疑难解答。"
+      ],
+      "implication": "区县项目调价上线期务必配备清晰FAQ，重点回应限次规则与夜间计费边界。",
+      "tags": [
+        "收费调整"
+      ]
+    },
+    {
+      "id": "b933e0f1082a",
+      "title": "新民视频 | 上海道路停车新政今起实施：15分钟内免费，工作日每天享2次 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yNXJWV1R3N05XeDFOV2d5ZzhsQXF1TWI3UmlWeDY2YlB6MnBxaTQtYlQ1LVBRb01uWDNFdzZzZGh0VUc1aXlKYlptVWh5QnBNN0lqcnYzQm92dw?oc=5",
+      "source": "",
+      "pub_date": "2026-11-18",
+      "fetched_date": "2027-01-01",
+      "snippet": "新民视频 | 上海道路停车新政今起实施：15分钟内免费，工作日每天享2次 上观",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海新政细化限次条件：15分钟内免费，工作日每天可享2次。；明确了“工作日每日2次”的精准触发门槛，实操颗粒度高。",
+      "key_points": [
+        "上海新政细化限次条件：15分钟内免费，工作日每天可享2次。",
+        "明确了“工作日每日2次”的精准触发门槛，实操颗粒度高。"
+      ],
+      "implication": "区分工作日与非工作日的限次逻辑，能精准匹配通勤与日常临停刚需。",
+      "tags": [
+        "免费时长",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "e485beaec8b8",
+      "title": "上海优化道路停车收费政策实施首日！新政落地情况如何？ - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51WVdzYWNFc0w3elc4Wlo4aXdOM1VVcXZIZllHUXlCcFkycWZ2azIzVDlxTHVMSUpZUlZyT0lXalJMakI3QUFIRmRCbFVCVG5OLUVN?oc=5",
+      "source": "",
+      "pub_date": "2026-11-18",
+      "fetched_date": "2027-01-01",
+      "snippet": "上海优化道路停车收费政策实施首日！新政落地情况如何？ 搜狐网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "一线/重点",
+      "summary": "关注上海优化道路停车收费政策实施首日的实际落地反馈。；摘要未披露首日周转率或投诉数据，属实施效果跟踪报道。",
+      "key_points": [
+        "关注上海优化道路停车收费政策实施首日的实际落地反馈。",
+        "摘要未披露首日周转率或投诉数据，属实施效果跟踪报道。"
+      ],
+      "implication": "新政首日往往集中暴露计费系统漏洞与标志牌更新滞后，需一线驻场兜底。",
+      "tags": [
+        "收费调整",
+        "行业观察"
+      ]
+    },
+    {
+      "id": "ad9e9175cc27",
+      "title": "注意！ 金山道路停车收费有变化2026-11-16 - 上海市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUs2Q09mWEY0ZG0yWGVsaTQwTDNMOGlGbFRLd1FPa0M5TGpUbnNsYTh4MWFGbEdxUklrTGdLLU9Eb3FmWjdDQnZORW1aNXprNEhpM2ZtWTY0dDB2akktZ2ltcnc5ZUpZYjhESUt5Y0ctQW1hSHJjUUpPZWV4V2dja1JsS0JGS3haQkE?oc=5",
+      "source": "",
+      "pub_date": "2026-11-16",
+      "fetched_date": "2027-01-01",
+      "snippet": "注意！ 金山道路停车收费有变化2026-11-16 上海市人民政府",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "县域/区县",
+      "summary": "上海市政府披露金山区11月16日发布道路停车收费调整动态。；未说明金山远郊区域具体价格档位变化，侧重区级落地通知。",
+      "key_points": [
+        "上海市政府披露金山区11月16日发布道路停车收费调整动态。",
+        "未说明金山远郊区域具体价格档位变化，侧重区级落地通知。"
+      ],
+      "implication": "郊区县域道路停车需结合供需差异执行，不宜一刀切套用中心城区费率。",
+      "tags": [
+        "收费调整"
+      ]
+    },
+    {
+      "id": "353e32e4a866",
+      "title": "人民锐评：停车计费做“减法”，城市治理做“加法” - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93d2dMMGdvMExTTzltTUxXaDloM1F5eFJBLVc0QWNfT3hqREFhWjV4ZEdybVM3REZJMXVDR0VBcElOQWs1bVJPMWNaN3hLWmthd1otR21mMVZOTlBkWFI3ZQ?oc=5",
+      "source": "",
+      "pub_date": "2026-11-16",
+      "fetched_date": "2027-01-01",
+      "snippet": "人民锐评：停车计费做“减法”，城市治理做“加法” ThePaper.cn",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "全国/省级",
+      "summary": "媒体评论停车计费做“减法”与城市治理做“加法”的协同关系。；属宏观评论文章，未涉及具体城市调价细则与运营数据。",
+      "key_points": [
+        "媒体评论停车计费做“减法”与城市治理做“加法”的协同关系。",
+        "属宏观评论文章，未涉及具体城市调价细则与运营数据。"
+      ],
+      "implication": "监管风向强调让利于短停民生，纯靠高起步价赚“过路费”的模式已不可持续。",
+      "tags": [
+        "行业观察",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "0caadb3aa85b",
+      "title": "多地优化停车收费！短时免费、夜间降价等 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PcXRJSlB3ak9sZjUxQjFLU0ZqZ1BvUnI4cExNbUVQTnpuMlpXM2dxZkl0c0paYVRtZ3dUQnhGcHdTdjlTcUpfYUl0VXRybVEzWG1RbWxmLWo0QQ?oc=5",
+      "source": "",
+      "pub_date": "2026-11-14",
+      "fetched_date": "2027-01-01",
+      "snippet": "多地优化停车收费！短时免费、夜间降价等 上观",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "全国/省级",
+      "summary": "上观梳理多地停车收费优化趋势，集中表现为短时免费与夜间降价。；属跨城共性归纳报道，未提供具体城市清单与价格数据。",
+      "key_points": [
+        "上观梳理多地停车收费优化趋势，集中表现为短时免费与夜间降价。",
+        "属跨城共性归纳报道，未提供具体城市清单与价格数据。"
+      ],
+      "implication": "“白天促周转、夜间让利居民”正成为全国路侧运营通用的定价范式。",
+      "tags": [
+        "免费时长",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "ae3150d0cb00",
+      "title": "15分钟内限次免费停！停车新政11月18日起施行 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVX240WE55TDBLT3RwUktCdXF2RV83TjZna3JxZG1PMjlheXhLTkVwVHA2WmxVRFJERkRNd21RYVV2cGxOWlJoX0VuNjVGelk1ZVdz?oc=5",
+      "source": "",
+      "pub_date": "2026-11-14",
+      "fetched_date": "2027-01-01",
+      "snippet": "15分钟内限次免费停！停车新政11月18日起施行 搜狐网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "cfe3d81a893b",
+      "title": "西安道路停车收费政策优化！11月18日起正式实施，短时免费来了 - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TNE9FVk9UVV8zUFJVS2NMUGUwb1gxdXlGS3VFbHF1X0oyWF83aElUaEkxdmpicnNPTkRpWExsWVduaHplbk1HM1J0UmFRU0d3MEVFS2x3?oc=5",
+      "source": "",
+      "pub_date": "2026-11-13",
+      "fetched_date": "2027-01-01",
+      "snippet": "西安道路停车收费政策优化！11月18日起正式实施，短时免费来了 QQ News",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "西安道路停车收费政策优化，定于11月18日起正式实施。；明确引入短时免费机制，但摘要未披露具体免费分钟数与费率。",
+      "key_points": [
+        "西安道路停车收费政策优化，定于11月18日起正式实施。",
+        "明确引入短时免费机制，但摘要未披露具体免费分钟数与费率。"
+      ],
+      "implication": "西北核心省会与上海同日落地短时免费，全国路侧免费窗口期已成普遍共识。",
+      "tags": [
+        "收费调整",
+        "免费时长"
+      ]
+    },
+    {
+      "id": "3f868c235854",
+      "title": "告别“包子2元 停车10元” 上海精细计费打造停车治理新样本 - 中安在线",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WNF9PNEZnYTR5YWpER0ZtZTdoTDhNSjQ5emRfMW1tVkFkQjV1UWhPN0hTZGZGWC1vV0tadU9LTTdSVXd3LTNyRDVOdmdKNXI0ZmtVRmx3RGxPbjhoT3NnSEVYY0hnZENvTENpRA?oc=5",
+      "source": "",
+      "pub_date": "2026-11-13",
+      "fetched_date": "2027-01-01",
+      "snippet": "告别“包子2元 停车10元” 上海精细计费打造停车治理新样本 中安在线",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "730a45bf24aa",
+      "title": "上海全面调整道路停车收费政策：11月18日起施行！ - 上海市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVnc0eml1T2pSc0gxNGE3ZF9ncHp1bVk4aUhMSEwya1RfU3Y4RHVkTlNGbmRRMUlhTDNmQ0FkVUU5bklKWEd4empkaFlVaUZpSUMyYXVDSnlXX1JxNURORjFRZGp5X1MyNjRyY1I5dl9Fd0E0cXFwTnc0MEQtM09aWmxTdGJ5dlhETHc?oc=5",
+      "source": "",
+      "pub_date": "2026-11-12",
+      "fetched_date": "2027-01-01",
+      "snippet": "上海全面调整道路停车收费政策：11月18日起施行！ 上海市人民政府",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海市政府发布全面调整道路停车收费政策，自11月18日起施行。；摘要未披露具体费率细节，属直辖市层面的正式政策落地通告。",
+      "key_points": [
+        "上海市政府发布全面调整道路停车收费政策，自11月18日起施行。",
+        "摘要未披露具体费率细节，属直辖市层面的正式政策落地通告。"
+      ],
+      "implication": "一线标杆城市道路停车价格机制重塑，可供各地发改与城管部门调价立项对标。",
+      "tags": [
+        "收费调整",
+        "法规条例"
+      ]
+    },
+    {
+      "id": "6c2fd8dca196",
+      "title": "好消息！上海全面调整道路停车收费政策：15分钟内停车免费！11月18日起施行 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYVkc3RHdVb1ZOdWxIbXFWb0lIaF9wU2EzQklmRG9QTUpjYlU0MWFjaFYxMmZIOUlyZWJrSzR1ZnJ1NW4zM004TG9XdjZVa3NlaU16N25pc2lWcWNZV3YtRw?oc=5",
+      "source": "",
+      "pub_date": "2026-11-12",
+      "fetched_date": "2027-01-01",
+      "snippet": "好消息！上海全面调整道路停车收费政策：15分钟内停车免费！11月18日起施行 ThePaper.cn",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海道路停车收费新政明确15分钟内免费，11月18日起正式施行。；未展开分区域费率表，聚焦落地时间节点与15分钟门槛。",
+      "key_points": [
+        "上海道路停车收费新政明确15分钟内免费，11月18日起正式施行。",
+        "未展开分区域费率表，聚焦落地时间节点与15分钟门槛。"
+      ],
+      "implication": "15分钟免费窗口需平台端精确识别入离场时间，对前端设备精度要求高。",
+      "tags": [
+        "免费时长",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "ff0eae632e7b",
+      "title": "北区政府合署停车场牌照招标 牌照期3年 12月3日截标 - www.hkcna.hk",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hRFBoWnhFdHlXMjJiU0N6NHlRUEM2NlhmazBMNzkwOUhqX1FUSUpmQm16WFJtT2lHTnk1aFpVbDhKTnpzSWRuVXBMU0ZLcmVjTi1VTmVvUjVsdXp0cVNkUl85OExGWk9ZMXFmakJJWQ?oc=5",
+      "source": "",
+      "pub_date": "2026-11-12",
+      "fetched_date": "2027-01-01",
+      "snippet": "北区政府合署停车场牌照招标 牌照期3年 12月3日截标 www.hkcna.hk",
+      "category": "tender",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "2ef7e8bbfd78",
+      "title": "上海时隔21年全面调整道路停车收费政策，增设15分钟内限次免费停 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vY015Sk1tQmp3elJNRlZ6R1ItWmotWnZnY0ZpLVYxNW43WGVoZzhQbmp2N3Rwb1BCbHJPRXdvelR3V2NRVXdIUzc5Tjd4TWxtRXF3OUZoaTJLYlB6U2lwTkJ4ako4Zw?oc=5",
+      "source": "",
+      "pub_date": "2026-11-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "上海时隔21年全面调整道路停车收费政策，增设15分钟内限次免费停 观察者网",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海时隔21年全面调整道路停车收费，增设15分钟内限次免费停。；政策兼具惠民短停与限次防滥用设计，未载明具体路段价格。",
+      "key_points": [
+        "上海时隔21年全面调整道路停车收费，增设15分钟内限次免费停。",
+        "政策兼具惠民短停与限次防滥用设计，未载明具体路段价格。"
+      ],
+      "implication": "“限次免费”是平衡短停刚需与防止长期蹭免费车位的关键制度设计。",
+      "tags": [
+        "收费调整",
+        "免费时长"
+      ]
+    },
+    {
+      "id": "16d743a4d8cf",
+      "title": "短停更省、长停更贵！上海道路停车收费新政落地，让紧张的路边车位转起来 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vZUdrTEx5YzRQVnl3WGp5QVhGTDEyMGt2Ui1uZUtBV2llNDFkbTh5T1J3VzFKZWNVR1ZUY2JmS3RMZktwYlhLMzlyOHRHZUpVV1pRakZWby1Ydw?oc=5",
+      "source": "",
+      "pub_date": "2026-11-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "短停更省、长停更贵！上海道路停车收费新政落地，让紧张的路边车位转起来 上观",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海新政确立“短停更省、长停更贵”结构，旨在提高路边车位周转。；未展示具体阶梯单价，重点阐明价格杠杆调控路侧泊位的导向。",
+      "key_points": [
+        "上海新政确立“短停更省、长停更贵”结构，旨在提高路边车位周转。",
+        "未展示具体阶梯单价，重点阐明价格杠杆调控路侧泊位的导向。"
+      ],
+      "implication": "长停高收费可有效将路侧长停车辆挤入路外封闭车场，盘活全网资产。",
+      "tags": [
+        "收费调整",
+        "行业观察"
+      ]
+    },
+    {
+      "id": "3f39a18664f8",
+      "title": "上海停车收费20多年来首次全面调整，新增每日两次“买咖啡”短时免费停车 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PMzRTaFZrZEVMdHlQVUtQOUJtTklIWTJEQVd2czY2aTdCTEFWSzVMUnA3S3p4ekkzSEtSRWJuamhSMk1JUmZLZDZkWGlrSDM0X0dMU2ctbGZGcDA?oc=5",
+      "source": "",
+      "pub_date": "2026-11-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "上海停车收费20多年来首次全面调整，新增每日两次“买咖啡”短时免费停车 上观新闻",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海20多年来首次全面调整停车收费，新增每日两次“买咖啡”短停免费。；明确每日享2次短时免费，未披露夜间与长停具体金额。",
+      "key_points": [
+        "上海20多年来首次全面调整停车收费，新增每日两次“买咖啡”短停免费。",
+        "明确每日享2次短时免费，未披露夜间与长停具体金额。"
+      ],
+      "implication": "将短时免费具象为“买咖啡”场景，大幅提升沿街商铺周转与市民好感度。",
+      "tags": [
+        "免费时长",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "32a742c2af41",
+      "title": "15分钟内限次免费停 时隔21年上海全面调整道路停车收费政策 - 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNa3dpN3ptai1LQmxfeTlnZlUtdEJNam1kZXBXaVJXSnlVTmRRQTZ5aHgzajBoTUxnVHg0Z3E4WmNBRExFSTNVN1R0WTJWMVVfVDVRXzF0aktzNS1ob21tTloySG9sVUVuLUhmRFh1OS0wZ085czItaWZwN1pjZmpIQzRoVW9NUEF5S2twUFlYNkhJY2E5VUlfVTR5d2tHNXpDQm9CQ0l3c3RZOWxqRmZoODZ5QW1ISWlnRF9NdmRCRXpaRVktVmFMN2tyaU1BMlRPbl9wV1pJSkpvdUx4dFlYREZKU2wtQXduWlpSTFFiaE1GY2dIVE9jQTczQkdBQzZhVHh6SkFqakUwMU9yUHdvaFktbEFkUm5PYmc?oc=5",
+      "source": "",
+      "pub_date": "2026-11-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "15分钟内限次免费停 时隔21年上海全面调整道路停车收费政策 新浪财经_金融信息服务商",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海时隔21年全面调价，核心机制为15分钟内限次免费停。；财经媒体复述新政主线，未补充具体分时段阶梯单价。",
+      "key_points": [
+        "上海时隔21年全面调价，核心机制为15分钟内限次免费停。",
+        "财经媒体复述新政主线，未补充具体分时段阶梯单价。"
+      ],
+      "implication": "老旧收费标准长期僵化后，系统性重构比零星微调更能理顺路内外价差。",
+      "tags": [
+        "收费调整",
+        "免费时长"
+      ]
+    },
+    {
+      "id": "d6c53fc1d6ed",
+      "title": "上海道路停车收费新政，重磅发布！11月18日起施行，短时停车限次免费 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vUjdVVEhpVVdRdXpqYkE2dGRHTURreTlPVnFnUVpiTG1ZNmJFWnBSeHczc1lBQlpCcUQ3cGkyc193R19jeC11RFpTdHhlRXhEdVNwUE4tLTVNaDBDRHc?oc=5",
+      "source": "",
+      "pub_date": "2026-11-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "上海道路停车收费新政，重磅发布！11月18日起施行，短时停车限次免费 上观",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海道路停车新政11月18日起施行，正式引入短时限次免费规则。；摘要信息有限，重点提示实施日期与限次免费核心变化。",
+      "key_points": [
+        "上海道路停车新政11月18日起施行，正式引入短时限次免费规则。",
+        "摘要信息有限，重点提示实施日期与限次免费核心变化。"
+      ],
+      "implication": "限次规则依赖城市级统一停车清分平台支撑，跨区联动计次是技术关键。",
+      "tags": [
+        "免费时长",
+        "国标平台"
+      ]
+    },
+    {
+      "id": "a5c2f4b22ccf",
+      "title": "“买2元包子付10元停车费”成历史！上海全面调整道路停车收费政策：15分钟内限次免费停，白天鼓励“短停快走”，夜间停车更省钱 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00Rl9ndGxya2lBOTVYd1RnRU85eWpmUjJKNUg0WDhTbk5vQ2Y3S0xpMjNmSmM2MDFMaWtnUzJic21CMnNNdkdKR3g5ai0?oc=5",
+      "source": "",
+      "pub_date": "2026-11-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "“买2元包子付10元停车费”成历史！上海全面调整道路停车收费政策：15分钟内限次免费停，白天鼓励“短停快走”，夜间停车更省钱 凤凰网",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海新政解决“买包子高价停车”痛点，15分钟内限次免费。；明确白天鼓励短停快走、夜间停车更省钱的分时段调控原则。",
+      "key_points": [
+        "上海新政解决“买包子高价停车”痛点，15分钟内限次免费。",
+        "明确白天鼓励短停快走、夜间停车更省钱的分时段调控原则。"
+      ],
+      "implication": "夜间降价可释放路侧夜间闲置泊位，一定程度补充老旧小区错时共享供给。",
+      "tags": [
+        "免费时长",
+        "错时共享"
+      ]
+    },
+    {
+      "id": "eb7419708eb0",
+      "title": "上海道路停车收费新政公布！15分钟内限次免费停，长时间停放阶梯计费，11月18日起施行 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWVG9nbHl4bVJnMnFQVF9vV1pzS1BzbUU1blBkVHhLZUlUQ19LZ0tUM2hNV3hjZERvT3BaemJndFROTmRIdXF4UzdxMi1KSV9UbkJz?oc=5",
+      "source": "",
+      "pub_date": "2026-11-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "上海道路停车收费新政公布！15分钟内限次免费停，长时间停放阶梯计费，11月18日起施行 搜狐网",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海新政于11月18日起施行，涵盖15分钟内限次免费停。；同时明确对长时间停放实行阶梯计费，用价格拉大长短停差距。",
+      "key_points": [
+        "上海新政于11月18日起施行，涵盖15分钟内限次免费停。",
+        "同时明确对长时间停放实行阶梯计费，用价格拉大长短停差距。"
+      ],
+      "implication": "“短免+长停阶梯”组合拳，能保护路侧营收不被免费时段过度侵蚀。",
+      "tags": [
+        "免费时长",
+        "收费调整"
+      ]
+    },
+    {
+      "id": "7dd0e71c8470",
+      "title": "见微知沪｜15分钟免费停车，道路停车收费调整背后的治理逻辑 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uVUkzTTRiY1BfZGw5aVlVVnZtb2dOSWZLcTFFemxPWjd5TzFrcFNrXzUtU1h4U19TUXlFNk9xdXhmMHdudVVNZWFkRjQzWjVvOHZvLXczeVNrdjA2Tmk3bw?oc=5",
+      "source": "",
+      "pub_date": "2026-11-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "见微知沪｜15分钟免费停车，道路停车收费调整背后的治理逻辑 ThePaper.cn",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "一线/重点",
+      "summary": "澎湃深度解读上海15分钟免费停车背后的城市治理逻辑。；侧重治理理念分析，未新增费率或泊位数量等硬参数。",
+      "key_points": [
+        "澎湃深度解读上海15分钟免费停车背后的城市治理逻辑。",
+        "侧重治理理念分析，未新增费率或泊位数量等硬参数。"
+      ],
+      "implication": "B2G项目申报调价时，需多用“微治理、便民接驳”叙事争取政府审批通过。",
+      "tags": [
+        "行业观察",
+        "免费时长"
+      ]
+    },
+    {
+      "id": "9e5639528b08",
+      "title": "事关停车收费，上海宣布：全面调整！ - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DdUxhWTFOOGpaS3lDQmd0UFZCSk5vUmZmQVUySjgzRVRTZzVEYjBncVIxRkdMUGlOYmVBT2x0V2RGczhEQm04dm1ZNlpLM3pjbnc?oc=5",
+      "source": "",
+      "pub_date": "2026-11-11",
+      "fetched_date": "2027-01-01",
+      "snippet": "事关停车收费，上海宣布：全面调整！ 搜狐网",
+      "category": "policy",
+      "worth_reading": "low",
+      "city_tier": "一线/重点",
+      "summary": "搜狐网转载上海宣布全面调整停车收费的简讯。；标题与摘要均无任何具体时间、免费时长或调价细则，信息增量极低。",
+      "key_points": [
+        "搜狐网转载上海宣布全面调整停车收费的简讯。",
+        "标题与摘要均无任何具体时间、免费时长或调价细则，信息增量极低。"
+      ],
+      "implication": "属泛化转载信息，缺乏实操参数，建议直接参考上海市政府或权威发布源。",
+      "tags": [
+        "收费调整"
+      ]
+    },
+    {
+      "id": "663ed5eaa068",
+      "title": "济南停车收费新规来了！政府定价停车场免费不少于30分钟，商场鼓励15分钟免费 - 齐鲁网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fWk50TGxTbklzSXoycVRNSUxRTmhJZWJFb0RFNWhOMHN0UEpYaFFhdFpiTGNodFpYb18tb0Zyamo0YXgwcnc0SWh4TUZWVzZEZ2syOWxFM19Cc0RzQXBmb1M4MmYxZXdTX1Z2VUpKcDRscnM5?oc=5",
+      "source": "",
+      "pub_date": "2026-11-09",
+      "fetched_date": "2027-01-01",
+      "snippet": "济南停车收费新规来了！政府定价停车场免费不少于30分钟，商场鼓励15分钟免费 齐鲁网",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "济南新规要求政府定价停车场免费不少于30分钟。；同时明确鼓励商业综合体等商场提供15分钟免费停放。",
+      "key_points": [
+        "济南新规要求政府定价停车场免费不少于30分钟。",
+        "同时明确鼓励商业综合体等商场提供15分钟免费停放。"
+      ],
+      "implication": "政府场站兜底30分钟+商场15分钟分层引导，三四线制定地方标准可直接对标。",
+      "tags": [
+        "免费时长",
+        "法规条例"
+      ]
+    },
+    {
+      "id": "67de880282fd",
+      "title": "土瓜湾街市公众停车场牌照招标 牌照期3年 11月30日截标 - www.hkcna.hk",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rWDE3SzY4OEJZb1ZNLUhOVVFwMkdHSjZVTnZNMHEtYjhaWlVxeWlyc1F4OGZBYjZsanlGWXl6NC1FRTdGWHNnTktEWGVOZVFQN2pzWkVwamtyVmEwVTE0c0x6VGd1eklXNGgyU3Nfdw?oc=5",
+      "source": "",
+      "pub_date": "2026-11-09",
+      "fetched_date": "2027-01-01",
+      "snippet": "土瓜湾街市公众停车场牌照招标 牌照期3年 11月30日截标 www.hkcna.hk",
+      "category": "tender",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "b3ca85ce61f3",
+      "title": "停车收费要算清“分钟账”（多棱镜） - 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lRDJRNEpmS2l2aDVMTmt6ME1TWWZvNUo3Zk1LZnlabVZnbXVLM0hqQUhwOHVURGxPTVV5d2JiTlo4d3JCbGszeTBCMmx3Z1BwNEFwZXMzci1xblltamRUd1Npa0VZZGJ4dXpLdnNORlFaYnpPOUhaNDNBNU9OVzQ?oc=5",
+      "source": "",
+      "pub_date": "2026-10-28",
+      "fetched_date": "2027-01-01",
+      "snippet": "停车收费要算清“分钟账”（多棱镜） 人民日报",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "全国/省级",
+      "summary": "人民日报关注停车收费“分钟账”，聚焦计费颗粒度精细化改革。；信息侧重舆论引导方向，未列举具体城市费率参数。",
+      "key_points": [
+        "人民日报关注停车收费“分钟账”，聚焦计费颗粒度精细化改革。",
+        "信息侧重舆论引导方向，未列举具体城市费率参数。"
+      ],
+      "implication": "央媒定调计费精细化，倒逼老旧停车场软件与道闸系统加速升级按分计费。",
+      "tags": [
+        "按分钟计费",
+        "行业观察"
+      ]
+    },
+    {
+      "id": "bdd8e1bfa11f",
+      "title": "通州9条道路停车电子收费泊位将上线 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83ank1SDNaV0dzYUFKenNGWUNhNG1Ud2VWSXBwYlNVaFVPQUtMUlhqTEFxbG9tSzJrNmYwNWxmd2FiSHRvLUhUdEsxV0I?oc=5",
+      "source": "",
+      "pub_date": "2026-10-25",
+      "fetched_date": "2027-01-01",
+      "snippet": "通州9条道路停车电子收费泊位将上线 凤凰网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "3a8fcc417f24",
+      "title": "隧道股份：中标“机场联络线申昆路停车场及虹桥商务区申昆路片区III-G03D-02 地块上盖综合开发工程（停车场及综合楼）”，中标金额约23.83亿元 - 每日经济新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtazZSaEExU0hMU2h5YVdfWURfSHUyaTJmLXR1djhfajlDV292WVdTNG0zdjQ4UFlLZ1JKMk4xclVickZnQmxKZ2xGcVRLM1ZUNzJHZnBscFFCdTV6Q0owLWFHbW5idw?oc=5",
+      "source": "",
+      "pub_date": "2026-10-25",
+      "fetched_date": "2027-01-01",
+      "snippet": "隧道股份：中标“机场联络线申昆路停车场及虹桥商务区申昆路片区III-G03D-02 地块上盖综合开发工程（停车场及综合楼）”，中标金额约23.83亿元 每日经济新闻",
+      "category": "tender",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "e3f77b8418fa",
+      "title": "视频丨地上公园地下车库，北京石景山这样破解老旧小区停车难题 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHMTVmN1d3MUpkelNiaWM5dENHY0xydWh2U0VUb3pmcVpQMS1PZURLZnZ1YzE1aFR0RzZtVGhDWDJySHpSUGtKM1Y3Z3dSOEI4bldfMm5KMWkyX0diVGEtZDRSUWF6cGhTQkZHcGFWY0N5UQ?oc=5",
+      "source": "",
+      "pub_date": "2026-10-19",
+      "fetched_date": "2027-01-01",
+      "snippet": "视频丨地上公园地下车库，北京石景山这样破解老旧小区停车难题 京报网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "2a1030763d24",
+      "title": "有人圈占市政路，有人空地竖P牌，有人当指导价透明，形形色色的停车场和收费乱象怎么破？ - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pX3RLUEZ5TUFWVFYtcFdOcUtkOVlWYVcxVVR1VVpMdmhCcGpBUU5ZN0NmMnQ4Q0h3YkFYTGx1X3VmLWRfV3E0NjFRNng?oc=5",
+      "source": "",
+      "pub_date": "2026-10-14",
+      "fetched_date": "2027-01-01",
+      "snippet": "有人圈占市政路，有人空地竖P牌，有人当指导价透明，形形色色的停车场和收费乱象怎么破？ 凤凰网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "862b338085f6",
+      "title": "停车“小账本”民生“大文章” 从济南修订机动车停车收费管理办法看城市治理精细化 - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81aWhyMUJmN3h1eVFMY3d4S05PSHhxQXhFZmo3MG0wWWV4aVZ0WE5EOE5zUkpta3hOVEJrQ252WWtKd1pTbzBobmJYTlVIVXdJS0RsRE1B?oc=5",
+      "source": "",
+      "pub_date": "2026-10-13",
+      "fetched_date": "2027-01-01",
+      "snippet": "停车“小账本”民生“大文章” 从济南修订机动车停车收费管理办法看城市治理精细化 QQ News",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "一线/重点",
+      "summary": "从济南修订机动车停车收费管理办法切入，剖析城市精细化治理。；侧重政策修订意义解读，未列出具体条文与泊位数量。",
+      "key_points": [
+        "从济南修订机动车停车收费管理办法切入，剖析城市精细化治理。",
+        "侧重政策修订意义解读，未列出具体条文与泊位数量。"
+      ],
+      "implication": "“收费管理办法”修订往往是地方重新核定路内路外收费目录的前置动作。",
+      "tags": [
+        "法规条例",
+        "行业观察"
+      ]
+    },
+    {
+      "id": "2b6308624068",
+      "title": "济南停车新办法出台！鼓励国家机关、事业单位的专用停车场免费向社会开放 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDSjFjc3hlRExaVXZYdGVUS1BCemRIOEdyODJMM0QxYk4xRlFWdzlIVExFQnY1S2licGpPam04YmNaNWloQWVQRzh1MW0?oc=5",
+      "source": "",
+      "pub_date": "2026-10-13",
+      "fetched_date": "2027-01-01",
+      "snippet": "济南停车新办法出台！鼓励国家机关、事业单位的专用停车场免费向社会开放 凤凰网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    },
+    {
+      "id": "0aa88e4d075f",
+      "title": "错时共享停车背后的一些思考 - 赛文交通网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zeFoydmRqcW13NkU5RWRpbzJTU0JYTkVRQ1hpWjdoTkdXdC1VTUlBOUJLREY1Uk5hQ3AtRElROEZZbUp3a2xyX0E4OTQ2QzVZQUdobVlNM0lIODFtaXctdjY5aFJnejRLZTRWZTdFRQ?oc=5",
+      "source": "",
+      "pub_date": "2026-10-08",
+      "fetched_date": "2027-01-01",
+      "snippet": "错时共享停车背后的一些思考 赛文交通网",
+      "category": "policy",
+      "worth_reading": "medium",
+      "city_tier": "",
+      "summary": null,
+      "key_points": [],
+      "implication": null,
+      "tags": []
+    }
+  ]
 }
