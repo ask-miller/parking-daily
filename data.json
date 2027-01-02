@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 08:49 (北京时间)",
-  "new_count_last_run": 250,
+  "updated_at": "2027-01-02 08:48 (北京时间)",
+  "new_count_last_run": 0,
   "daily_briefs": {
     "2027-01-01": {
       "headline": "多城密集推行“限次短时免费+按分钟/阶梯计费”，路侧运营转向高周转与效率增收。",
@@ -10,14 +10,23 @@
         "关键动向 3：B2G商业逻辑正从“首段高门槛收费”转向“短停让利促周转+长停累进分流+企业凭运营效率增收”。"
       ],
       "watch_out": "短时免费与分钟计费将摊薄路侧传统保底收入，三四线及区县运营商在配合调价时，务必同步争取“每日限次+多部门欠费联查”配套条款并升级清分系统。"
+    },
+    "2027-01-02": {
+      "headline": "计费精细化与错时共享加速落地，地市路侧扩收与“李鬼代缴”乱象需同步防范",
+      "highlights": [
+        "精细计费与停充规则细化：江苏探索分钟级计费、上海推行精细计费，济南明确免费时长底线与充电停车收费新规，另有新政实施“15分钟内限次免费”。",
+        "非一线路侧扩收与共享破题：大庆8路段及商城启动收费、濮阳恢复路侧收费，湖北实现智慧停车市州全覆盖，黑龙江探索公交场站错时共享。",
+        "缴费生态合规风险凸显：多地曝出停车催缴短信“李鬼代缴”加价超五成乱象，消协提示须防官方通道被仿冒劫持。"
+      ],
+      "watch_out": "地方国企与运营商在推进路侧收费和短时免费新规时，务必封堵外部代缴接口漏洞并统一官方催缴入口，避免加价灰产反噬收费公信力。"
     }
   },
   "source_status": {
-    "GNews:停车收费 政策 OR": "ok (90)",
-    "GNews:路侧停车 OR 路内": "ok (24)",
-    "GNews:智慧停车 县城 OR": "ok (49)",
-    "GNews:错时共享 停车 OR": "ok (51)",
-    "GNews:停车场 特许经营 O": "ok (39)",
+    "GNews:停车收费 政策 OR": "error: HTTPError: 503 Server Error: Service Unavailable fo",
+    "GNews:路侧停车 OR 路内": "error: HTTPError: 503 Server Error: Service Unavailable fo",
+    "GNews:智慧停车 县城 OR": "error: HTTPError: 503 Server Error: Service Unavailable fo",
+    "GNews:错时共享 停车 OR": "error: HTTPError: 503 Server Error: Service Unavailable fo",
+    "GNews:停车场 特许经营 O": "error: HTTPError: 503 Server Error: Service Unavailable fo",
     "Bing:停车收费 政策 OR": "ok (0)",
     "Bing:路侧停车 OR 路内": "ok (0)",
     "Bing:智慧停车 县城 OR": "ok (0)",
@@ -35,11 +44,17 @@
       "snippet": "湖北全年新增城市停车泊位超10万个 智慧停车实现市州全覆盖 搜狐网",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "全国/省级",
+      "summary": "湖北全年新增城市停车泊位超10万个。；智慧停车实现全省市州全覆盖，缺具体联网标准。",
+      "key_points": [
+        "湖北全年新增城市停车泊位超10万个。",
+        "智慧停车实现全省市州全覆盖，缺具体联网标准。"
+      ],
+      "implication": "省级统筹与市州级平台覆盖已成标配，地市项目建设重心将转向运营提效与数据变现。",
+      "tags": [
+        "泊位增量",
+        "国标平台"
+      ]
     },
     {
       "id": "037691158d07",
@@ -50,12 +65,18 @@
       "fetched_date": "2027-01-01",
       "snippet": "北京新增1.22万个共享车位、120个错时共享停车场 ！查询入口 凤凰网",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "北京新增1.22万个共享车位及120个错时共享停车场。；同步开放查询入口，提升存量车位触达率。",
+      "key_points": [
+        "北京新增1.22万个共享车位及120个错时共享停车场。",
+        "同步开放查询入口，提升存量车位触达率。"
+      ],
+      "implication": "错时共享已进入规模化交付与C端导流阶段，地方平台需打通动态余位查询接口。",
+      "tags": [
+        "错时共享",
+        "平台导流"
+      ]
     },
     {
       "id": "9c2afd7340bb",
@@ -66,12 +87,17 @@
       "fetched_date": "2027-01-01",
       "snippet": "海淀新增一处便民停车场！39个车位开放，就在—— 京报网",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "low",
+      "city_tier": "一线/重点",
+      "summary": "北京海淀区新增一处39个车位的便民停车场。；原标题残缺且属极小规模局部动态，信息有限。",
+      "key_points": [
+        "北京海淀区新增一处39个车位的便民停车场。",
+        "原标题残缺且属极小规模局部动态，信息有限。"
+      ],
+      "implication": "39个车位的微更新项目体量过小，对区域运营模式参考价值较低。",
+      "tags": [
+        "泊位增量"
+      ]
     },
     {
       "id": "cfc3664fa10a",
@@ -171,11 +197,17 @@
       "snippet": "报道后｜三里河路东侧人行道清理违停车，挖掘周边停车资源 京报网",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "一线/重点",
+      "summary": "针对三里河路东侧人行道清理违停车辆。；执法清理后同步挖掘周边停车资源，侧重局部治理。",
+      "key_points": [
+        "针对三里河路东侧人行道清理违停车辆。",
+        "执法清理后同步挖掘周边停车资源，侧重局部治理。"
+      ],
+      "implication": "三四线城管协同路侧运营可借鉴“严管违停+周边补位”联动，减少执法阻力。",
+      "tags": [
+        "违停治理",
+        "资源挖潜"
+      ]
     },
     {
       "id": "8eef7f84b5e8",
@@ -187,11 +219,17 @@
       "snippet": "物业进驻后停车依然乱，收费管理≠只收费不管理 京报网",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "一线/重点",
+      "summary": "聚焦物业进驻后停车仍混乱的社区治理痛点。；指出收费管理不能等同于只收费不管理。",
+      "key_points": [
+        "聚焦物业进驻后停车仍混乱的社区治理痛点。",
+        "指出收费管理不能等同于只收费不管理。"
+      ],
+      "implication": "提醒封闭场站与小区运营商，定价收费必须匹配秩序引导与车位周转服务。",
+      "tags": [
+        "场站运营",
+        "行业观察"
+      ]
     },
     {
       "id": "2674e12cdb7d",
@@ -303,22 +341,6 @@
       ]
     },
     {
-      "id": "beb67cb6f270",
-      "title": "道路安全风险突出，新西兰南岛城堡山停车收费临时暂停至1 月中旬_丹佛_新闻 - 华人头条",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrSWpsWmpQV2ZPOFJnN2lvZXBnLURlTERXa1hXQ3dlWnNLU3VEWGwzZkZ2ZTlQdC0wZXhOYUJKSWVJZ1BsRGduNXhmNW0wdHd0bDJOUGNoZkdlR0E4emc?oc=5",
-      "source": "",
-      "pub_date": "2026-12-24",
-      "fetched_date": "2027-01-01",
-      "snippet": "道路安全风险突出，新西兰南岛城堡山停车收费临时暂停至1 月中旬_丹佛_新闻 华人头条",
-      "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
-    },
-    {
       "id": "1da89fda7c3a",
       "title": "聚焦10件群众期盼事丨破解“停车难” 南充多向发力让出行更顺畅 - 川观新闻",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KcEVFdWw1NE5fY3czLU00N3FodDU1SjlaT3RmbTRYWm5Ka29CSy1MYzNqNHRmZFZ5bFUxVFl2bl9HU3p5VUNHMERvS0dOQQ?oc=5",
@@ -328,11 +350,39 @@
       "snippet": "聚焦10件群众期盼事丨破解“停车难” 南充多向发力让出行更顺畅 川观新闻",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "地级市",
+      "summary": "四川南充聚焦群众期盼多向发力破解“停车难”。；摘要未披露具体新增泊位数及收费细则。",
+      "key_points": [
+        "四川南充聚焦群众期盼多向发力破解“停车难”。",
+        "摘要未披露具体新增泊位数及收费细则。"
+      ],
+      "implication": "反映地级市将治停纳入民生实事工程，运营商可重点对接当地城投民生补短板需求。",
+      "tags": [
+        "建设动态",
+        "地市治理"
+      ]
+    },
+    {
+      "id": "beb67cb6f270",
+      "title": "道路安全风险突出，新西兰南岛城堡山停车收费临时暂停至1 月中旬_丹佛_新闻 - 华人头条",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrSWpsWmpQV2ZPOFJnN2lvZXBnLURlTERXa1hXQ3dlWnNLU3VEWGwzZkZ2ZTlQdC0wZXhOYUJKSWVJZ1BsRGduNXhmNW0wdHd0bDJOUGNoZkdlR0E4emc?oc=5",
+      "source": "",
+      "pub_date": "2026-12-24",
+      "fetched_date": "2027-01-01",
+      "snippet": "道路安全风险突出，新西兰南岛城堡山停车收费临时暂停至1 月中旬_丹佛_新闻 华人头条",
+      "category": "policy",
+      "worth_reading": "low",
+      "city_tier": "全国/省级",
+      "summary": "新西兰南岛城堡山因道路安全风险临时暂停停车收费。；暂停至1月中旬，属境外景区临时措施，与国内关联弱。",
+      "key_points": [
+        "新西兰南岛城堡山因道路安全风险临时暂停停车收费。",
+        "暂停至1月中旬，属境外景区临时措施，与国内关联弱。"
+      ],
+      "implication": "仅作极端天气或安全风险下的景区免收参考，对国内城市B2G业务无直接借鉴。",
+      "tags": [
+        "境外资讯",
+        "景区停车"
+      ]
     },
     {
       "id": "20f9cb78a1f1",
@@ -343,12 +393,18 @@
       "fetched_date": "2027-01-01",
       "snippet": "北京中心城区新增超万个错时共享车位 中国青年网",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "北京中心城区新增超万个错时共享车位。；与全市新增1.22万个共享车位落地动态一致。",
+      "key_points": [
+        "北京中心城区新增超万个错时共享车位。",
+        "与全市新增1.22万个共享车位落地动态一致。"
+      ],
+      "implication": "核心区供给受限时，政企联动盘活存量泊位是成本最低的扩容路径。",
+      "tags": [
+        "错时共享",
+        "存量盘活"
+      ]
     },
     {
       "id": "577303041e23",
@@ -359,12 +415,17 @@
       "fetched_date": "2027-01-01",
       "snippet": "北京中心城区新增120个错时共享停车场，来查查您家周边有没有—— QQ News",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "low",
+      "city_tier": "一线/重点",
+      "summary": "北京中心城区新增120个错时共享停车场。；属查询引导类推送且标题残缺，无新增参数细节。",
+      "key_points": [
+        "北京中心城区新增120个错时共享停车场。",
+        "属查询引导类推送且标题残缺，无新增参数细节。"
+      ],
+      "implication": "重复性导流新闻，可关注其公布的120个点位业态分布以评估错峰匹配度。",
+      "tags": [
+        "错时共享"
+      ]
     },
     {
       "id": "16a46f38814f",
@@ -375,12 +436,62 @@
       "fetched_date": "2027-01-01",
       "snippet": "12月31日起，大庆8个路段启动路侧停车收费；一商城停车场启动收费！ ThePaper.cn",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "地级市",
+      "summary": "12月31日起大庆8个路段启动路侧停车收费。；同日一家商城停车场同步启动收费，无具体费率。",
+      "key_points": [
+        "12月31日起大庆8个路段启动路侧停车收费。",
+        "同日一家商城停车场同步启动收费，无具体费率。"
+      ],
+      "implication": "东北地级市路侧与商业体同步规范收费，体现非一线城市存量收费化加速。",
+      "tags": [
+        "收费调整",
+        "路侧运营"
+      ]
+    },
+    {
+      "id": "c76819291111",
+      "title": "12月31日起，大庆新增8条路段启动停车收费！萨尔图中央商城同步收费 - 凤凰网黑龙江",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xckt4b3VrLWNyWGluOHE3WElYN0pORlAyN2Y5WTZvYl9xV0RlSTQwVVB3eHg0S3VKbGdiSkFmNGJXVjJ4QTVxa3lsQQ?oc=5",
+      "source": "",
+      "pub_date": "2026-12-22",
+      "fetched_date": "2027-01-01",
+      "snippet": "12月31日起，大庆新增8条路段启动停车收费！萨尔图中央商城同步收费 凤凰网黑龙江",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "地级市",
+      "summary": "12月31日起大庆新增8条路段启动路侧收费。；萨尔图中央商城同步收费，明确了核心区位。",
+      "key_points": [
+        "12月31日起大庆新增8条路段启动路侧收费。",
+        "萨尔图中央商城同步收费，明确了核心区位。"
+      ],
+      "implication": "路侧严管与商业停车场同步收费可防止车辆外溢占道，利于提升商圈车位周转。",
+      "tags": [
+        "收费调整",
+        "路侧运营"
+      ]
+    },
+    {
+      "id": "a89b69fadbc9",
+      "title": "辖区单位部分车位向居民开放，错时共享新增1.22万个车位 中心城区新增120个错时共享停车场 - 北京市人民政府门户网站",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkeXR1MmtSY055SC1kY1dteHlUbERVZ0NOaG1ZNXRLX1hPNVBSVGNCRnVCbDBOZHlhdXJDV2ZLR0FDTGQ2ZENfeHY1ZUE3YXZvOTBITldtclRxeVh4MF9OYmxLdm5fNVZxWTZfLTZZcFVheVhsQ1dVZVB6djZ3X0U?oc=5",
+      "source": "",
+      "pub_date": "2026-12-22",
+      "fetched_date": "2027-01-01",
+      "snippet": "辖区单位部分车位向居民开放，错时共享新增1.22万个车位 中心城区新增120个错时共享停车场 北京市人民政府门户网站",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "北京辖区单位开放部分车位，错时共享新增1.22万个。；中心城区共新增120个错时共享停车场，政府官网发布。",
+      "key_points": [
+        "北京辖区单位开放部分车位，错时共享新增1.22万个。",
+        "中心城区共新增120个错时共享停车场，政府官网发布。"
+      ],
+      "implication": "以辖区单位车位为主力供给，示范了政府协调企事业单位开放内部场站的机制。",
+      "tags": [
+        "错时共享",
+        "B2G协作"
+      ]
     },
     {
       "id": "4f2e7855936c",
@@ -392,27 +503,17 @@
       "snippet": "大庆8条路段+中央商城停车场，将启动停车收费 腾讯新闻",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
-    },
-    {
-      "id": "c76819291111",
-      "title": "12月31日起，大庆新增8条路段启动停车收费！萨尔图中央商城同步收费 - 凤凰网黑龙江",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xckt4b3VrLWNyWGluOHE3WElYN0pORlAyN2Y5WTZvYl9xV0RlSTQwVVB3eHg0S3VKbGdiSkFmNGJXVjJ4QTVxa3lsQQ?oc=5",
-      "source": "",
-      "pub_date": "2026-12-22",
-      "fetched_date": "2027-01-01",
-      "snippet": "12月31日起，大庆新增8条路段启动停车收费！萨尔图中央商城同步收费 凤凰网黑龙江",
-      "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "地级市",
+      "summary": "大庆8条路段及中央商城停车场将启动收费。；未披露具体启动日期与分时段收费标准。",
+      "key_points": [
+        "大庆8条路段及中央商城停车场将启动收费。",
+        "未披露具体启动日期与分时段收费标准。"
+      ],
+      "implication": "可作为东北资源型地级市推进路侧及商圈商业化收费的落地观察样本。",
+      "tags": [
+        "收费调整",
+        "路侧运营"
+      ]
     },
     {
       "id": "87d1483ca626",
@@ -424,11 +525,17 @@
       "snippet": "大庆8条路段+中央商城停车场，将启动停车收费 凤凰网",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "地级市",
+      "summary": "大庆8条路段及中央商城停车场即将启动收费。；与同日多篇报道重复，缺乏费率与免费时长细节。",
+      "key_points": [
+        "大庆8条路段及中央商城停车场即将启动收费。",
+        "与同日多篇报道重复，缺乏费率与免费时长细节。"
+      ],
+      "implication": "关注大庆后续定价听证及国企运营承接主体，研判东北地市收费接受度。",
+      "tags": [
+        "收费调整",
+        "路侧运营"
+      ]
     },
     {
       "id": "59e8d8854b0c",
@@ -440,27 +547,17 @@
       "snippet": "提醒！大庆8条路段+中央商城停车场，将启动停车收费 凤凰网",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
-    },
-    {
-      "id": "a89b69fadbc9",
-      "title": "辖区单位部分车位向居民开放，错时共享新增1.22万个车位 中心城区新增120个错时共享停车场 - 北京市人民政府门户网站",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkeXR1MmtSY055SC1kY1dteHlUbERVZ0NOaG1ZNXRLX1hPNVBSVGNCRnVCbDBOZHlhdXJDV2ZLR0FDTGQ2ZENfeHY1ZUE3YXZvOTBITldtclRxeVh4MF9OYmxLdm5fNVZxWTZfLTZZcFVheVhsQ1dVZVB6djZ3X0U?oc=5",
-      "source": "",
-      "pub_date": "2026-12-22",
-      "fetched_date": "2027-01-01",
-      "snippet": "辖区单位部分车位向居民开放，错时共享新增1.22万个车位 中心城区新增120个错时共享停车场 北京市人民政府门户网站",
-      "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "地级市",
+      "summary": "提醒市民大庆8条路段及中央商城将启动收费。；属于收费前舆论预热提醒，未含具体规则参数。",
+      "key_points": [
+        "提醒市民大庆8条路段及中央商城将启动收费。",
+        "属于收费前舆论预热提醒，未含具体规则参数。"
+      ],
+      "implication": "三四线启动路侧收费前高频次媒体提醒，是降低上线初期投诉率的必要动作。",
+      "tags": [
+        "收费调整",
+        "路侧运营"
+      ]
     },
     {
       "id": "e4252a014912",
@@ -471,12 +568,18 @@
       "fetched_date": "2027-01-01",
       "snippet": "北京市消协提示：停车催缴短信不乱点，别因停车费多花冤枉钱 京报网",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "北京消协提示警惕停车催缴短信，勿轻信乱点击。；直指诱导缴费导致多花冤枉钱的消费陷阱。",
+      "key_points": [
+        "北京消协提示警惕停车催缴短信，勿轻信乱点击。",
+        "直指诱导缴费导致多花冤枉钱的消费陷阱。"
+      ],
+      "implication": "欠费清收必须强化官方唯一缴费入口宣传，防止诈骗或违规代缴损耗品牌信誉。",
+      "tags": [
+        "欠费追缴",
+        "合规风控"
+      ]
     },
     {
       "id": "f8dd6fa43274",
@@ -488,11 +591,17 @@
       "snippet": "濮阳这条路路侧停车泊位恢复收费 凤凰网",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "地级市",
+      "summary": "河南濮阳某路段路侧停车泊位宣布恢复收费。；标题未点明具体路段名称及恢复后的计费标准。",
+      "key_points": [
+        "河南濮阳某路段路侧停车泊位宣布恢复收费。",
+        "标题未点明具体路段名称及恢复后的计费标准。"
+      ],
+      "implication": "地级市路侧泊位“暂停后恢复收费”较常见，往往伴随运营权移交或设备改造完成。",
+      "tags": [
+        "收费调整",
+        "路侧运营"
+      ]
     },
     {
       "id": "734a31bb4505",
@@ -504,11 +613,17 @@
       "snippet": "“错时共享”破题停车难 黑龙江日报",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "全国/省级",
+      "summary": "黑龙江日报聚焦“错时共享”破解城市停车难。；属省级媒体综合报道，摘要未提供具体城市与数据。",
+      "key_points": [
+        "黑龙江日报聚焦“错时共享”破解城市停车难。",
+        "属省级媒体综合报道，摘要未提供具体城市与数据。"
+      ],
+      "implication": "反映东北省级层面持续为错时共享定调，有利于地方推进单位车位对外开放。",
+      "tags": [
+        "错时共享",
+        "行业观察"
+      ]
     },
     {
       "id": "03a294803279",
@@ -536,11 +651,17 @@
       "snippet": "公交场站“腾”出泊位 城市停车“共享”破题 黑龙江日报",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "全国/省级",
+      "summary": "探索利用公交场站“腾”出泊位实现城市停车共享。；摘要未披露试点城市及错峰停放时段与费率。",
+      "key_points": [
+        "探索利用公交场站“腾”出泊位实现城市停车共享。",
+        "摘要未披露试点城市及错峰停放时段与费率。"
+      ],
+      "implication": "公交场站夜间或闲时资源丰富且权属清晰，是城投平台极佳的盘活增收资产。",
+      "tags": [
+        "错时共享",
+        "场站运营"
+      ]
     },
     {
       "id": "eedaa2d9a425",
@@ -552,11 +673,17 @@
       "snippet": "官方回应停车7小时被收费217.5元，高额停车费对游客影响多大？ 房天下",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "全国/省级",
+      "summary": "官方回应停车7小时收费217.5元的高价争议。；探讨高额停车费对游客体验的影响，未指明城市。",
+      "key_points": [
+        "官方回应停车7小时收费217.5元的高价争议。",
+        "探讨高额停车费对游客体验的影响，未指明城市。"
+      ],
+      "implication": "高收费虽合法合规但易引发文旅舆情，景区及商圈定价需合理设置封顶价格。",
+      "tags": [
+        "定价机制",
+        "封顶规则"
+      ]
     },
     {
       "id": "677b24b1169b",
@@ -583,12 +710,17 @@
       "fetched_date": "2027-01-01",
       "snippet": "上海迪士尼度假区停车最省钱的办法，看完再走 微博",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "low",
+      "city_tier": "一线/重点",
+      "summary": "介绍上海迪士尼度假区停车的省钱攻略。；属个人微博C端消费攻略，无行业运营或政策信息。",
+      "key_points": [
+        "介绍上海迪士尼度假区停车的省钱攻略。",
+        "属个人微博C端消费攻略，无行业运营或政策信息。"
+      ],
+      "implication": "纯消费省钱贴，对智慧停车行业建设与B2G运营无参考价值。",
+      "tags": [
+        "泛资讯"
+      ]
     },
     {
       "id": "6287bf4f9156",
@@ -599,12 +731,18 @@
       "fetched_date": "2027-01-01",
       "snippet": "5元的停车费，平台敢收你7元！起底路侧停车收费“李鬼代缴” 京报网",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "揭露路侧停车收费“李鬼代缴”，5元停车费被收7元。；第三方非授权平台拦截或诱导车主加价缴费。",
+      "key_points": [
+        "揭露路侧停车收费“李鬼代缴”，5元停车费被收7元。",
+        "第三方非授权平台拦截或诱导车主加价缴费。"
+      ],
+      "implication": "路侧运营方应排查车牌欠费查询接口防爬措施，堵住“李鬼”加价代缴套利空间。",
+      "tags": [
+        "欠费追缴",
+        "合规风控"
+      ]
     },
     {
       "id": "1e2afaec833b",
@@ -615,12 +753,18 @@
       "fetched_date": "2027-01-01",
       "snippet": "一条停车催缴短信，悄悄加价超五成？起底路侧停车收费“李鬼代缴”生意经 新湖南",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "全国/省级",
+      "summary": "曝光路侧停车催缴短信加价超五成的“李鬼代缴”灰产。；揭示灰产通过短信诱导车主进入加价代缴渠道。",
+      "key_points": [
+        "曝光路侧停车催缴短信加价超五成的“李鬼代缴”灰产。",
+        "揭示灰产通过短信诱导车主进入加价代缴渠道。"
+      ],
+      "implication": "欠费催缴短信易被仿冒，建议运营商采用官方认证短信签名或官方App直推。",
+      "tags": [
+        "欠费追缴",
+        "合规风控"
+      ]
     },
     {
       "id": "d56aed419e87",
@@ -631,12 +775,18 @@
       "fetched_date": "2027-01-01",
       "snippet": "5元的停车费，平台敢收你7元！起底路侧停车收费“李鬼代缴” QQ News",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "起底5元路侧停车费被代缴平台加价至7元乱象。；聚焦第三方代缴加价问题，与京报网报道同源。",
+      "key_points": [
+        "起底5元路侧停车费被代缴平台加价至7元乱象。",
+        "聚焦第三方代缴加价问题，与京报网报道同源。"
+      ],
+      "implication": "可作为运营风控警示案例，及时在现场P牌及公众号公示官方零手续费缴费渠道。",
+      "tags": [
+        "欠费追缴",
+        "合规风控"
+      ]
     },
     {
       "id": "b14875f40a9c",
@@ -691,12 +841,17 @@
       "fetched_date": "2027-01-01",
       "snippet": "库克山车位一早告急，沿路车辆扎堆，停车收费政策引讨论_苏里南_新闻 华人头条",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "low",
+      "city_tier": "全国/省级",
+      "summary": "境外景区库克山车位紧张引发沿路扎堆及收费讨论。；属海外地方资讯且标签错乱，与国内行业关联极低。",
+      "key_points": [
+        "境外景区库克山车位紧张引发沿路扎堆及收费讨论。",
+        "属海外地方资讯且标签错乱，与国内行业关联极低。"
+      ],
+      "implication": "海外景区供需失衡见闻，对国内智慧停车系统建设与定价无直接指导意义。",
+      "tags": [
+        "境外资讯"
+      ]
     },
     {
       "id": "6e08c4f6e395",
@@ -707,12 +862,17 @@
       "fetched_date": "2027-01-01",
       "snippet": "著名景点挤爆了！收费停车场“一位难求”，还有8处景点即将收费 新西兰中文先驱网",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "low",
+      "city_tier": "全国/省级",
+      "summary": "新西兰著名景点停车场爆满，另有8处景点即将收费。；属海外旅游交通新闻，无国内政策或运营参数。",
+      "key_points": [
+        "新西兰著名景点停车场爆满，另有8处景点即将收费。",
+        "属海外旅游交通新闻，无国内政策或运营参数。"
+      ],
+      "implication": "海外景区推行收费调节客流动态，对国内B2G及县域停车业务参考价值较低。",
+      "tags": [
+        "境外资讯"
+      ]
     },
     {
       "id": "781588dbd0f9",
@@ -723,12 +883,18 @@
       "fetched_date": "2027-01-01",
       "snippet": "免费停车有时间“底线”，充电停车收费更明确，12月1日起济南这项新规正式实施 搜狐网",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "济南12月1日起实施新规，明确免费停车时间底线。；新规同时对新能源车充电停车收费作出更明确规定。",
+      "key_points": [
+        "济南12月1日起实施新规，明确免费停车时间底线。",
+        "新规同时对新能源车充电停车收费作出更明确规定。"
+      ],
+      "implication": "停充一体收费边界模糊是行业普遍痛点，济南明确收费及免停底线极具定价参考价值。",
+      "tags": [
+        "免费时长",
+        "停充一体"
+      ]
     },
     {
       "id": "0beee484fb4a",
@@ -783,12 +949,18 @@
       "fetched_date": "2027-01-01",
       "snippet": "停车收费告别向上取整！江苏这里率先探索分钟级精准计费 Sohu",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "全国/省级",
+      "summary": "江苏率先探索分钟级精准计费，告别“向上取整”。；具体落地城市与每分钟单价摘要中未详细展开。",
+      "key_points": [
+        "江苏率先探索分钟级精准计费，告别“向上取整”。",
+        "具体落地城市与每分钟单价摘要中未详细展开。"
+      ],
+      "implication": "分钟级计费是打破“停超1分钟多收1小时”争议的大趋势，软硬件需支持高精度计时。",
+      "tags": [
+        "收费调整",
+        "精细计费"
+      ]
     },
     {
       "id": "91abfc01966b",
@@ -822,11 +994,17 @@
       "snippet": "株洲缓解停车难，你感受到这些变化了吗？ 新湖南",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "地级市",
+      "summary": "聚焦湖南株洲缓解城市停车难的阶段性变化。；属民生回访类报道，未披露具体泊位或政策数据。",
+      "key_points": [
+        "聚焦湖南株洲缓解城市停车难的阶段性变化。",
+        "属民生回访类报道，未披露具体泊位或政策数据。"
+      ],
+      "implication": "可追踪株洲作为中部工业地级市的治停组合拳，重点关注其老旧区改造路径。",
+      "tags": [
+        "地市治理",
+        "行业观察"
+      ]
     },
     {
       "id": "361957e31158",
@@ -937,6 +1115,28 @@
       ]
     },
     {
+      "id": "ae3150d0cb00",
+      "title": "15分钟内限次免费停！停车新政11月18日起施行 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVX240WE55TDBLT3RwUktCdXF2RV83TjZna3JxZG1PMjlheXhLTkVwVHA2WmxVRFJERkRNd21RYVV2cGxOWlJoX0VuNjVGelk1ZVdz?oc=5",
+      "source": "",
+      "pub_date": "2026-11-14",
+      "fetched_date": "2027-01-01",
+      "snippet": "15分钟内限次免费停！停车新政11月18日起施行 搜狐网",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "全国/省级",
+      "summary": "11月18日起施行停车新政，规定15分钟内限次免费停。；限次规则可防恶意反复进出蹭免停，城市未在标题提及。",
+      "key_points": [
+        "11月18日起施行停车新政，规定15分钟内限次免费停。",
+        "限次规则可防恶意反复进出蹭免停，城市未在标题提及。"
+      ],
+      "implication": "“免费时长+限次”是极精妙的定价风控条款，可有效遏制网约车或周边车辆套利。",
+      "tags": [
+        "免费时长",
+        "法规条例"
+      ]
+    },
+    {
       "id": "0caadb3aa85b",
       "title": "多地优化停车收费！短时免费、夜间降价等 - 上观",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PcXRJSlB3ak9sZjUxQjFLU0ZqZ1BvUnI4cExNbUVQTnpuMlpXM2dxZkl0c0paYVRtZ3dUQnhGcHdTdjlTcUpfYUl0VXRybVEzWG1RbWxmLWo0QQ?oc=5",
@@ -957,22 +1157,6 @@
         "免费时长",
         "收费调整"
       ]
-    },
-    {
-      "id": "ae3150d0cb00",
-      "title": "15分钟内限次免费停！停车新政11月18日起施行 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVX240WE55TDBLT3RwUktCdXF2RV83TjZna3JxZG1PMjlheXhLTkVwVHA2WmxVRFJERkRNd21RYVV2cGxOWlJoX0VuNjVGelk1ZVdz?oc=5",
-      "source": "",
-      "pub_date": "2026-11-14",
-      "fetched_date": "2027-01-01",
-      "snippet": "15分钟内限次免费停！停车新政11月18日起施行 搜狐网",
-      "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
     },
     {
       "id": "cfe3d81a893b",
@@ -1005,12 +1189,18 @@
       "fetched_date": "2027-01-01",
       "snippet": "告别“包子2元 停车10元” 上海精细计费打造停车治理新样本 中安在线",
       "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "上海推行精细计费，破解短时停车费远高于消费额痛点。；以精细化计费规则打造超大城市停车治理新样本。",
+      "key_points": [
+        "上海推行精细计费，破解短时停车费远高于消费额痛点。",
+        "以精细化计费规则打造超大城市停车治理新样本。"
+      ],
+      "implication": "短时快停高费率阻碍路侧消费活力，精细计费可兼顾临停便民与商业街区引流。",
+      "tags": [
+        "精细计费",
+        "收费调整"
+      ]
     },
     {
       "id": "730a45bf24aa",
@@ -1339,11 +1529,17 @@
       "snippet": "通州9条道路停车电子收费泊位将上线 凤凰网",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "一线/重点",
+      "summary": "北京通州区9条道路停车电子收费泊位即将上线。；标志着副中心外围道路进一步纳入电子收费管理。",
+      "key_points": [
+        "北京通州区9条道路停车电子收费泊位即将上线。",
+        "标志着副中心外围道路进一步纳入电子收费管理。"
+      ],
+      "implication": "电子收费向城市副中心及区县下沉，关注其路侧设备选型与欠费联动机制。",
+      "tags": [
+        "路侧运营",
+        "建设动态"
+      ]
     },
     {
       "id": "3a8fcc417f24",
@@ -1371,11 +1567,17 @@
       "snippet": "视频丨地上公园地下车库，北京石景山这样破解老旧小区停车难题 京报网",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "一线/重点",
+      "summary": "北京石景山采用“地上公园+地下车库”破解老旧小区停车难。；通过复合开发释放地下空间资源，属典型工程样本。",
+      "key_points": [
+        "北京石景山采用“地上公园+地下车库”破解老旧小区停车难。",
+        "通过复合开发释放地下空间资源，属典型工程样本。"
+      ],
+      "implication": "土地集约化改造虽重资产，但“公园+人防/地下车库”模式易获政府专项债支持。",
+      "tags": [
+        "建设动态",
+        "复合开发"
+      ]
     },
     {
       "id": "2a1030763d24",
@@ -1387,11 +1589,39 @@
       "snippet": "有人圈占市政路，有人空地竖P牌，有人当指导价透明，形形色色的停车场和收费乱象怎么破？ 凤凰网",
       "category": "policy",
       "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
+      "city_tier": "全国/省级",
+      "summary": "盘点圈占市政路、私设P牌、定价不透明等收费乱象。；探讨如何治理形形色色的违规停车场，未指明具体地区。",
+      "key_points": [
+        "盘点圈占市政路、私设P牌、定价不透明等收费乱象。",
+        "探讨如何治理形形色色的违规停车场，未指明具体地区。"
+      ],
+      "implication": "地方国企接管停车资源前，务必先协同交警、市场监管清理私设黑场与违规占道。",
+      "tags": [
+        "行业观察",
+        "合规监管"
+      ]
+    },
+    {
+      "id": "2b6308624068",
+      "title": "济南停车新办法出台！鼓励国家机关、事业单位的专用停车场免费向社会开放 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDSjFjc3hlRExaVXZYdGVUS1BCemRIOEdyODJMM0QxYk4xRlFWdzlIVExFQnY1S2licGpPam04YmNaNWloQWVQRzh1MW0?oc=5",
+      "source": "",
+      "pub_date": "2026-10-13",
+      "fetched_date": "2027-01-01",
+      "snippet": "济南停车新办法出台！鼓励国家机关、事业单位的专用停车场免费向社会开放 凤凰网",
+      "category": "policy",
+      "worth_reading": "high",
+      "city_tier": "一线/重点",
+      "summary": "济南出台停车新办法，鼓励机关事业单位车场免费开放。；以政策文件形式推动公共机构专用泊位向社会共享。",
+      "key_points": [
+        "济南出台停车新办法，鼓励机关事业单位车场免费开放。",
+        "以政策文件形式推动公共机构专用泊位向社会共享。"
+      ],
+      "implication": "机关单位免费或错时开放需解决门禁联动与安全免责问题，是地方政府破局抓手。",
+      "tags": [
+        "法规条例",
+        "错时共享"
+      ]
     },
     {
       "id": "862b338085f6",
@@ -1414,22 +1644,6 @@
         "法规条例",
         "行业观察"
       ]
-    },
-    {
-      "id": "2b6308624068",
-      "title": "济南停车新办法出台！鼓励国家机关、事业单位的专用停车场免费向社会开放 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDSjFjc3hlRExaVXZYdGVUS1BCemRIOEdyODJMM0QxYk4xRlFWdzlIVExFQnY1S2licGpPam04YmNaNWloQWVQRzh1MW0?oc=5",
-      "source": "",
-      "pub_date": "2026-10-13",
-      "fetched_date": "2027-01-01",
-      "snippet": "济南停车新办法出台！鼓励国家机关、事业单位的专用停车场免费向社会开放 凤凰网",
-      "category": "policy",
-      "worth_reading": "medium",
-      "city_tier": "",
-      "summary": null,
-      "key_points": [],
-      "implication": null,
-      "tags": []
     },
     {
       "id": "0aa88e4d075f",
